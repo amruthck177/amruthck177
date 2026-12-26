@@ -48,7 +48,7 @@
 
 <p align="center"><a href="https://github.com/amruthck177/CampusRedressal"><img src="./assets/v3/projects/campusredressal.svg" width="100%" alt="CampusRedressal: Campus grievance tracking portal. View project details."/></a></p>
 
-<p align="center"><a href="https://campus-redressal-92c9rjywk-code-x-cb6b.vercel.app"><img src="./assets/v3/projects/live-demo.svg" width="142" alt="CampusRedressal — Published demo"/></a> <a href="https://amruth-c-k.pages.dev/projects/campusredressal"><img src="./assets/v3/projects/case-study.svg" width="142" alt="CampusRedressal — Case study"/></a></p>
+<p align="center"><a href="https://amruth-c-k.pages.dev/projects/campusredressal"><img src="./assets/v3/projects/case-study.svg" width="142" alt="CampusRedressal — Case study"/></a></p>
 
 <p align="center"><a href="https://github.com/amruthck177/AI_resume_analzier"><img src="./assets/v3/projects/resume-analyzer.svg" width="100%" alt="AI Resume Analyzer: Document and job-description analysis. View project details."/></a></p>
 
