@@ -153,6 +153,23 @@ The technologies below reflect tools I have used in projects and coursework. I a
 
 The contribution graphics show the GitHub calendar and use a decorative animated path. A GitHub Actions workflow refreshes them daily once merged to the default branch.
 
+## Additional selected public projects
+
+These repositories were selected after reviewing documentation, setup instructions and implemented core source. The descriptions are intentionally limited to evidenced functionality, not claims of production readiness or independent end-to-end execution.
+
+| Project | Purpose |
+| :--- | :--- |
+| [Aetheria](https://github.com/amruthck177/Atheria) | A wellness journal with mood tracking, breathing and meditation tools. |
+| [Calculator with AI](https://github.com/amruthck177/calculator_with_ai) | A scientific calculator with a Gemini-assisted maths tutor. |
+| [CampusLedger](https://github.com/amruthck177/Student_management_system) | A college management application for student and academic records. |
+| [CampusFind](https://github.com/amruthck177/CampusFind) | A campus lost-and-found portal for reporting and claiming items. |
+| [TradeDesk](https://github.com/amruthck177/trade_desk) | A field-service tool for recording jobs and generating invoices. |
+| [AtmosVibe](https://github.com/amruthck177/weather_app) | A weather dashboard for forecasts and map-based weather information. |
+| [SecureGen](https://github.com/amruthck177/Password_generator) | A configurable password generator with a React interface. |
+| [XP & Streak Card](https://github.com/amruthck177/xp_card) | A gamified activity tracker with quests, XP and streak history. |
+| [Space Escaper](https://github.com/amruthck177/space_escaper) | A browser arcade shooter with asteroids, power-ups and leaderboards. |
+| [DEADBEEF](https://github.com/amruthck177/DEADBEEF) | A browser survival game with escalating hazards and accessibility controls. |
+
 ## GitHub developer analytics
 
 The graphical dashboard presents GitHub's contribution calendar with total contributions, active days, contributions during the latest 30 calendar days, longest streak, streak at the snapshot date, peak daily contributions, monthly totals and weekday distribution. Month boundaries can be partial; GitHub contributions are not synonymous with commits. The animated snake, city and pixel chase all visualize the same daily counts. Visit [my GitHub profile](https://github.com/amruthck177) for the current activity calendar; no unverified language percentages or proficiency ratings are shown.
