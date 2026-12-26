@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/ack-logo.svg" width="430" alt="ACK — Amruth C K animated monogram" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ack-logo-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ack-logo.svg"/>
+    <img src="./assets/ack-logo.svg" width="430" alt="ACK — Amruth C K animated monogram"/>
+  </picture>
 </p>
 
 <h2 align="center">AI/ML Engineering Student · Full-Stack Developer · Security-Minded Builder</h2>
