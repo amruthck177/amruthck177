@@ -23,6 +23,7 @@
 <p align="center">
   <a href="mailto:amruthck123@gmail.com"><img src="./assets/v3/email.svg" width="30%" alt="Email"/></a>
   <a href="./PROFILE_DETAILS.md"><img src="./assets/v3/text-version.svg" width="30%" alt="Text version"/></a>
+  <a href="./PROFILE_MOBILE.md"><img src="./assets/v3/mobile/open.svg" width="30%" alt="Mobile view"/></a>
 </p>
 
 <a name="ack-about"></a>
