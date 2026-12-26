@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 285" width="760" height="285" role="img" aria-label="ACK · Contribution City">
 <title>ACK · Contribution City</title><desc>99 contributions. Each column represents one day; taller columns indicate more activity.</desc>
 <style>text{font-family:system-ui,-apple-system,Segoe UI,sans-serif}.moving{display:inline}@media(prefers-reduced-motion:reduce){.moving{display:none}}</style>
-<rect width="760" height="285" rx="14" fill="#0c1523"/>
-<rect x="1" y="1" width="758" height="283" rx="13" fill="none" stroke="#26384c"/>
-<text x="20" y="28" font-size="17" font-weight="700" fill="#e7f3ff">ACK · Contribution City</text>
-<text x="20" y="45" font-size="10" font-weight="400" fill="#9aadc3">99 contributions • each column is a day</text>
+<rect width="760" height="285" rx="14" fill="#07111f"/>
+<rect x="1" y="1" width="758" height="283" rx="13" fill="none" stroke="#203953"/>
+<text x="25" y="35" font-size="21" font-weight="700" fill="#f5f7fa">ACK · Contribution City</text>
+<text x="25" y="55" font-size="12" font-weight="400" fill="#9dafc2">99 contributions • each column is a day</text>
 <g><title>2025-12-21: 0</title><polygon points="70.00,128.00 79.46,130.97 79.46,129.97 70.00,127.00" fill="#263649" opacity=".68"/><polygon points="79.46,130.97 85.61,128.00 85.61,127.00 79.46,129.97" fill="#263649" opacity=".44"/><polygon points="70.00,127.00 79.46,129.97 85.61,127.00 76.15,124.03" fill="#263649"/></g>
 <g><title>2025-12-22: 0</title><polygon points="62.52,131.30 71.98,134.27 71.98,133.27 62.52,130.30" fill="#263649" opacity=".68"/><polygon points="71.98,134.27 78.13,131.30 78.13,130.30 71.98,133.27" fill="#263649" opacity=".44"/><polygon points="62.52,130.30 71.98,133.27 78.13,130.30 68.67,127.33" fill="#263649"/></g>
 <g><title>2025-12-28: 0</title><polygon points="81.00,129.81 90.46,132.78 90.46,131.78 81.00,128.81" fill="#263649" opacity=".68"/><polygon points="90.46,132.78 96.61,129.81 96.61,128.81 90.46,131.78" fill="#263649" opacity=".44"/><polygon points="81.00,128.81 90.46,131.78 96.61,128.81 87.15,125.84" fill="#263649"/></g>
@@ -376,5 +376,5 @@
 <g><title>2026-12-19: 0</title><polygon points="586.12,240.37 595.58,243.34 595.58,242.34 586.12,239.37" fill="#263649" opacity=".68"/><polygon points="595.58,243.34 601.73,240.37 601.73,239.37 595.58,242.34" fill="#263649" opacity=".44"/><polygon points="586.12,239.37 595.58,242.34 601.73,239.37 592.27,236.40" fill="#263649"/></g>
 <g><title>2026-12-25: 0</title><polygon points="604.60,238.88 614.06,241.85 614.06,240.85 604.60,237.88" fill="#263649" opacity=".68"/><polygon points="614.06,241.85 620.21,238.88 620.21,237.88 614.06,240.85" fill="#263649" opacity=".44"/><polygon points="604.60,237.88 614.06,240.85 620.21,237.88 610.75,234.91" fill="#263649"/></g>
 <g><title>2026-12-26: 1</title><polygon points="597.12,242.18 606.58,245.15 606.58,228.06 597.12,225.09" fill="#164e71" opacity=".68"/><polygon points="606.58,245.15 612.73,242.18 612.73,225.09 606.58,228.06" fill="#164e71" opacity=".44"/><polygon points="597.12,225.09 606.58,228.06 612.73,225.09 603.27,222.12" fill="#164e71"/></g>
-<text x="20" y="270" font-size="10" font-weight="400" fill="#9aadc3">Height and color encode daily contribution count • not repository count</text>
+<text x="20" y="270" font-size="10" font-weight="400" fill="#9dafc2">Height and color encode daily contribution count • not repository count</text>
 </svg>
