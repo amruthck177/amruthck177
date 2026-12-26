@@ -53,7 +53,7 @@
 
 <p align="center"><a href="https://github.com/amruthck177/Amruth_C_K"><img src="./assets/v3/projects/source.svg" width="142" alt="ACK Professional Portfolio — Source code"/></a></p>
 
-<p align="center"><img src="./assets/dashboard/workflow-full.svg" width="100%" alt="Engineering workflow: requirements, planning, system design, implementation, testing, improvement and deployment."/></p>
+<p align="center"><img src="./assets/v3/workflow.svg" width="100%" alt="Seven-stage engineering workflow: requirements, planning, system design, implementation, testing, improvement and deployment documentation. Each stage identifies a typical output; feedback and testing can return work to an earlier stage."/></p>
 
 <a name="ack-analytics"></a>
 
