@@ -67,14 +67,9 @@
 
 <a name="ack-learning"></a>
 
-<p align="center"><img src="./assets/dashboard/learning-full.svg" width="100%" alt="Detailed learning roadmap for Python, data structures and algorithms, software engineering, AI and machine learning, system design and interface development."/></p>
+<p align="center"><img src="./assets/v3/learning/roadmap.svg" width="100%" alt="Learning roadmap: self-reported Python foundation and six ongoing development tracks, including Python, data structures and algorithms, software engineering, AI and machine learning, system design and UI/UX, with practice goals for each."/></p>
 
-<p align="center"><a href="https://leetcode.com/u/AMRUTHCK/"><img src="./assets/dashboard/leetcode-full.svg" width="100%" alt="AMRUTHCK LeetCode coding practice. Click for live solved counts, submission history and rank."/></a></p>
-
-<p align="center">
-  <a href="https://leetcard.jacoblin.cool/AMRUTHCK?theme=dark"><img src="https://img.shields.io/badge/Live%20LeetCode%20Stats-10253F?style=for-the-badge&amp;logo=leetcode&amp;logoColor=7DDFFF" alt="Live LeetCode Stats"/></a>
-  <a href="https://github.com/amruthck177"><img src="https://img.shields.io/badge/GitHub%20profile-10253F?style=for-the-badge&amp;logo=github&amp;logoColor=7DDFFF" alt="GitHub profile"/></a>
-</p>
+<p align="center"><a href="https://leetcode.com/u/AMRUTHCK/"><img src="./assets/v3/learning/coding-practice.svg" width="100%" alt="AMRUTHCK LeetCode coding practice: understand constraints, plan, implement, test, analyze time and space complexity, and revisit patterns. Select to open the official LeetCode profile for current solved counts, submissions and rank."/></a></p>
 
 <a name="ack-contact"></a>
 
