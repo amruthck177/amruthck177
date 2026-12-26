@@ -192,6 +192,6 @@ My proposed coding-practice routine is to understand constraints, choose an appr
 
 ## Open to opportunities
 
-I am interested in software development and AI/ML internships, full-stack and academic automation projects, hackathon collaborations, freelance web development and open-source learning opportunities. I welcome technical feedback, mentorship and collaboration on meaningful projects.
+I am interested in software development and AI/ML internships, where I can learn in an engineering team and contribute to practical projects. I welcome academic automation, full-stack, hackathon and open-source learning collaborations; scoped website or small-application freelance work; and professional networking, mentorship and technical feedback. These are areas of interest, not claims of employment, client history or universal availability.
 
-[Portfolio](https://amruth-c-k.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/amruthck22/) · [LeetCode](https://leetcode.com/u/AMRUTHCK/)
+[Portfolio](https://amruth-c-k.pages.dev/) · [Résumé](https://amruth-c-k.pages.dev/resume) · [LinkedIn](https://www.linkedin.com/in/amruthck22/) · [Email](mailto:amruthck123@gmail.com) · [LeetCode](https://leetcode.com/u/AMRUTHCK/)
