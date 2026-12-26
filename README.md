@@ -23,7 +23,7 @@
 
 <a name="ack-skills"></a>
 
-<p align="center"><img src="./assets/dashboard/toolkit-full.svg" width="100%" alt="Detailed technical toolkit and practical use across programming, frontend, backend, databases, applied AI and tools."/></p>
+<p align="center"><img src="./assets/v3/ecosystem.svg" width="100%" alt="Technology ecosystem connecting programming foundations, frontend, backend APIs, databases, applied AI, optimization and engineering tools. Current learning priorities are shown separately."/></p>
 
 <a name="ack-projects"></a>
 
