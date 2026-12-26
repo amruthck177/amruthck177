@@ -171,7 +171,7 @@ The graphical dashboard presents GitHub's contribution calendar with total contr
 
 ## Learning priorities and academic development
 
-My roadmap is an ongoing plan, not a list of completed expertise.
+My roadmap is an ongoing plan, not a list of completed expertise. My self-reported starting foundation is familiarity with Python loops, lists, dictionaries and functions; I am continuing to strengthen these skills.
 
 | Learning area | Topics I am strengthening |
 | :--- | :--- |
@@ -182,7 +182,9 @@ My roadmap is an ongoing plan, not a list of completed expertise.
 | System design | Requirements, data flow, API design, service boundaries and architecture fundamentals |
 | UI/UX | Accessible layouts, responsive design, usability and thoughtful presentation |
 
-For coding practice, I work toward understanding the underlying approach, alternative solutions, edge cases, and time and space complexity rather than memorizing answers.
+Practice goals: build structured Python utilities with tests; solve progressively harder DSA problems; design, build, test and document software features; implement and evaluate small AI experiments; design a small system from requirements; and build and iterate on usable interfaces.
+
+My proposed coding-practice routine is to understand constraints, choose an approach, write clean code, check edge cases, analyze time and space complexity, and revisit problem patterns. I work toward understanding alternative solutions rather than memorizing answers. [My official LeetCode profile](https://leetcode.com/u/AMRUTHCK/) provides current solved counts, submissions and rank; this dashboard does not embed unverified statistics.
 
 ## Open to opportunities
 
