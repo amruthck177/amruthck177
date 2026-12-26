@@ -27,23 +27,31 @@
 
 <a name="ack-projects"></a>
 
-<p align="center"><img src="./assets/dashboard/projects-full-a.svg" width="100%" alt="Academic and full-stack project case studies: GradePilot, Digital Attendance System, SlotSync and CampusRedressal. Includes problems, approaches, features, technologies and scope."/></p>
+<p align="center"><img src="./assets/v3/projects/intro.svg" width="100%" alt="Project showcase: eight project case studies with schematic system overviews, not screenshots."/></p>
 
-<p align="center">
-  <a href="https://github.com/amruthck177/GradePilot"><img src="https://img.shields.io/badge/GradePilot-10253F?style=for-the-badge&amp;logo=github&amp;logoColor=7DDFFF" alt="GradePilot"/></a>
-  <a href="https://amruth-c-k.pages.dev/projects"><img src="https://img.shields.io/badge/Attendance-10253F?style=for-the-badge&amp;logoColor=7DDFFF" alt="Attendance"/></a>
-  <a href="https://github.com/amruthck177/SlotSync"><img src="https://img.shields.io/badge/SlotSync-10253F?style=for-the-badge&amp;logo=github&amp;logoColor=7DDFFF" alt="SlotSync"/></a>
-  <a href="https://github.com/amruthck177/CampusRedressal"><img src="https://img.shields.io/badge/CampusRedressal-10253F?style=for-the-badge&amp;logo=github&amp;logoColor=7DDFFF" alt="CampusRedressal"/></a>
-</p>
+<p align="center"><a href="https://github.com/amruthck177/GradePilot"><img src="./assets/v3/projects/gradepilot.svg" width="100%" alt="GradePilot: Development-stage student academic planning MVP. View project details."/></a></p>
 
-<p align="center"><img src="./assets/dashboard/projects-full-b.svg" width="100%" alt="AI and personal application case studies: AI Resume Analyzer, AgentGuard 2.0, LinkGuard and ACK Professional Portfolio. Includes problems, approaches, features, technologies and scope."/></p>
+<p align="center"><a href="https://amruth-c-k.pages.dev/projects"><img src="./assets/v3/projects/attendance.svg" width="100%" alt="Digital Attendance System: Private academic team project overview. View project details."/></a></p>
 
-<p align="center">
-  <a href="https://github.com/amruthck177/AI_resume_analzier"><img src="https://img.shields.io/badge/Resume%20Analyzer-10253F?style=for-the-badge&amp;logo=github&amp;logoColor=7DDFFF" alt="Resume Analyzer"/></a>
-  <a href="https://github.com/amruthck177/Agent_Gaurd"><img src="https://img.shields.io/badge/AgentGuard-10253F?style=for-the-badge&amp;logo=github&amp;logoColor=7DDFFF" alt="AgentGuard"/></a>
-  <a href="https://github.com/amruthck177/LinkGaurd"><img src="https://img.shields.io/badge/LinkGuard-10253F?style=for-the-badge&amp;logo=github&amp;logoColor=7DDFFF" alt="LinkGuard"/></a>
-  <a href="https://amruth-c-k.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-10253F?style=for-the-badge&amp;logoColor=7DDFFF" alt="Portfolio"/></a>
-</p>
+<p align="center"><a href="https://github.com/amruthck177/SlotSync"><img src="./assets/v3/projects/slotsync.svg" width="100%" alt="SlotSync: Constraint-based academic scheduling. View project details."/></a></p>
+
+<p align="center"><a href="https://amruth-c-k.pages.dev/projects/slotsync"><img src="./assets/v3/projects/case-study.svg" width="142" alt="SlotSync — Case study"/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/CampusRedressal"><img src="./assets/v3/projects/campusredressal.svg" width="100%" alt="CampusRedressal: Campus grievance tracking portal. View project details."/></a></p>
+
+<p align="center"><a href="https://campus-redressal-92c9rjywk-code-x-cb6b.vercel.app"><img src="./assets/v3/projects/live-demo.svg" width="142" alt="CampusRedressal — Published demo"/></a> <a href="https://amruth-c-k.pages.dev/projects/campusredressal"><img src="./assets/v3/projects/case-study.svg" width="142" alt="CampusRedressal — Case study"/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/AI_resume_analzier"><img src="./assets/v3/projects/resume-analyzer.svg" width="100%" alt="AI Resume Analyzer: Document and job-description analysis. View project details."/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/Agent_Gaurd"><img src="./assets/v3/projects/agentguard.svg" width="100%" alt="AgentGuard 2.0: Proof-of-concept AI agent approval gateway. View project details."/></a></p>
+
+<p align="center"><a href="https://amruth-c-k.pages.dev/projects/agentguard-2-0"><img src="./assets/v3/projects/case-study.svg" width="142" alt="AgentGuard 2.0 — Case study"/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/LinkGaurd"><img src="./assets/v3/projects/linkguard.svg" width="100%" alt="LinkGuard: Explainable URL analysis. View project details."/></a></p>
+
+<p align="center"><a href="https://amruth-c-k.pages.dev/"><img src="./assets/v3/projects/portfolio.svg" width="100%" alt="ACK Professional Portfolio: Live personal website. View project details."/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/Amruth_C_K"><img src="./assets/v3/projects/source.svg" width="142" alt="ACK Professional Portfolio — Source code"/></a></p>
 
 <p align="center"><img src="./assets/dashboard/workflow-full.svg" width="100%" alt="Engineering workflow: requirements, planning, system design, implementation, testing, improvement and deployment."/></p>
 
