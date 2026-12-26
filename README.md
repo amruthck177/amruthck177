@@ -73,13 +73,14 @@
 
 <a name="ack-contact"></a>
 
-<p align="center"><img src="./assets/dashboard/opportunities-full.svg" width="100%" alt="Open to internships, project collaborations, freelance development and professional growth."/></p>
+<p align="center"><img src="./assets/v3/contact/opportunities.svg" width="100%" alt="Open to software engineering and AI/ML internships, academic projects and hackathon collaborations, freelance web development, open-source learning, mentorship and feedback."/></p>
 
-<p align="center">
-  <a href="https://amruth-c-k.pages.dev/"><img src="./assets/v3/portfolio.svg" width="21%" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/amruthck22/"><img src="./assets/v3/linkedin.svg" width="21%" alt="LinkedIn"/></a>
-  <a href="https://amruth-c-k.pages.dev/resume"><img src="./assets/v3/resume.svg" width="21%" alt="Resume"/></a>
-  <a href="mailto:amruthck123@gmail.com"><img src="./assets/v3/email.svg" width="21%" alt="Email"/></a>
-</p>
+<p align="center"><a href="https://amruth-c-k.pages.dev/"><img src="./assets/v3/contact/portfolio.svg" width="100%" alt="Portfolio and selected projects"/></a></p>
+
+<p align="center"><a href="https://amruth-c-k.pages.dev/resume"><img src="./assets/v3/contact/resume.svg" width="100%" alt="View résumé"/></a></p>
+
+<p align="center"><a href="https://www.linkedin.com/in/amruthck22/"><img src="./assets/v3/contact/linkedin.svg" width="100%" alt="Connect on LinkedIn"/></a></p>
+
+<p align="center"><a href="mailto:amruthck123@gmail.com"><img src="./assets/v3/contact/email.svg" width="100%" alt="Send email"/></a></p>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=amruthck177&amp;label=Profile%20Views&amp;color=10253f&amp;style=for-the-badge" alt="Profile view counter"/></p>
