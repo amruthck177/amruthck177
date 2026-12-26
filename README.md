@@ -8,6 +8,8 @@
 
 <h2 align="center">AI/ML Engineering Student · Full-Stack Developer · Security-Minded Builder</h2>
 
+<p align="center"><img src="./assets/typing.svg" width="650" alt="Build intelligent systems. Engineer secure software. Keep learning."/></p>
+
 <p align="center">Learn continuously. Build thoughtfully. Improve with evidence.</p>
 
 <p align="center">
@@ -384,6 +386,27 @@ These technologies represent my project experience and ongoing development pract
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=amruthck177&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true&amp;line=0B9FD8&amp;point=FFFFFF" alt="GitHub contribution activity"/>
 </p>
+
+## Contribution visualizations
+
+<p align="center">
+  <img width="100%" src="./assets/contributions/snake.svg" alt="ACK orbit snake contribution calendar"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="./assets/contributions/city.svg" alt="ACK three-dimensional contribution city"/>
+</p>
+
+<details>
+<summary><strong>Pixel chase — alternate animated contribution calendar</strong></summary>
+
+<p align="center">
+  <img width="100%" src="./assets/contributions/pacman.svg" alt="ACK Pixel Chase contribution calendar"/>
+</p>
+
+</details>
+
+The custom graphics use GitHub's contribution calendar, with a scheduled refresh. The animated paths are decorative; the colored cells and city heights encode contribution counts. 
 
 ## Problem solving
 
