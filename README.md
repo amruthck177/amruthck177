@@ -1,6 +1,6 @@
 <a name="ack-top"></a>
 
-<p align="center"><img src="./assets/v3/hero.svg" width="100%" alt="ACK Intelligence OS — Amruth C K, AI and ML engineering student and aspiring software engineer"/></p>
+<p align="center"><img src="./assets/v3/hero.svg" width="100%" alt="Amruth C K — animated ACK logo, AI and ML engineering student and aspiring software engineer"/></p>
 
 <p align="center">
   <a href="#ack-about"><img src="./assets/v3/about.svg" width="30%" alt="About"/></a>
@@ -62,6 +62,30 @@
 
 <p align="center"><a href="https://github.com/amruthck177/Amruth_C_K"><img src="./assets/v3/projects/source.svg" width="142" alt="ACK Professional Portfolio — Source code"/></a></p>
 
+<a name="ack-additional"></a>
+
+<p align="center"><img src="./assets/v3/additional/intro.svg" width="100%" alt="Additional selected public projects, with implemented core features and documented setup."/></p>
+
+<p align="center"><a href="https://github.com/amruthck177/Atheria"><img src="./assets/v3/additional/aetheria.svg" width="100%" alt="Aetheria: A wellness journal with mood tracking, breathing and meditation tools. View source repository."/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/calculator_with_ai"><img src="./assets/v3/additional/calculator.svg" width="100%" alt="Calculator with AI: A scientific calculator with a Gemini-assisted maths tutor. View source repository."/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/Student_management_system"><img src="./assets/v3/additional/campusledger.svg" width="100%" alt="CampusLedger: A college management application for student and academic records. View source repository."/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/CampusFind"><img src="./assets/v3/additional/campusfind.svg" width="100%" alt="CampusFind: A campus lost-and-found portal for reporting and claiming items. View source repository."/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/trade_desk"><img src="./assets/v3/additional/tradedesk.svg" width="100%" alt="TradeDesk: A field-service tool for recording jobs and generating invoices. View source repository."/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/weather_app"><img src="./assets/v3/additional/atmosvibe.svg" width="100%" alt="AtmosVibe: A weather dashboard for forecasts and map-based weather information. View source repository."/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/Password_generator"><img src="./assets/v3/additional/securegen.svg" width="100%" alt="SecureGen: A configurable password generator with a React interface. View source repository."/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/xp_card"><img src="./assets/v3/additional/xp-card.svg" width="100%" alt="XP & Streak Card: A gamified activity tracker with quests, XP and streak history. View source repository."/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/space_escaper"><img src="./assets/v3/additional/space-escaper.svg" width="100%" alt="Space Escaper: A browser arcade shooter with asteroids, power-ups and leaderboards. View source repository."/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/DEADBEEF"><img src="./assets/v3/additional/deadbeef.svg" width="100%" alt="DEADBEEF: A browser survival game with escalating hazards and accessibility controls. View source repository."/></a></p>
+
 <p align="center"><img src="./assets/v3/workflow.svg" width="100%" alt="Seven-stage engineering workflow: requirements, planning, system design, implementation, testing, improvement and deployment documentation. Each stage identifies a typical output; feedback and testing can return work to an earlier stage."/></p>
 
 <a name="ack-analytics"></a>
@@ -92,4 +116,4 @@
 
 <p align="center"><a href="mailto:amruthck123@gmail.com"><img src="./assets/v3/contact/email.svg" width="100%" alt="Send email"/></a></p>
 
-<p align="center"><a href="#ack-top"><img src="./assets/v3/footer.svg" width="100%" alt="ACK Intelligence OS — Amruth C K. Learn continuously, build thoughtfully, improve with evidence. Back to top."/></a></p>
+<p align="center"><a href="#ack-top"><img src="./assets/v3/footer.svg" width="100%" alt="Amruth C K. Learn continuously, build thoughtfully, improve with evidence. Back to top."/></a></p>
