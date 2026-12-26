@@ -11,6 +11,7 @@ from pathlib import Path
 import sys
 import urllib.request
 from typing import NamedTuple
+from v3_analytics import draw as analytics
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "assets" / "contributions"
@@ -163,7 +164,7 @@ def city(days,total):
 
 def write(calendar: dict, out: Path=OUT):
     days,total=parse(calendar)
-    rendered={"snake.svg":grid(days,total,"snake"),"pacman.svg":grid(days,total,"pacman"),"city.svg":city(days,total)}
+    rendered={"snake.svg":grid(days,total,"snake"),"pacman.svg":grid(days,total,"pacman"),"city.svg":city(days,total),"analytics.svg":analytics(days,total)}
     out.mkdir(parents=True,exist_ok=True)
     for name,content in rendered.items():
         temp=out/(name+".tmp")
