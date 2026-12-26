@@ -57,6 +57,8 @@
 
 <a name="ack-analytics"></a>
 
+<p align="center"><a href="https://github.com/amruthck177"><img src="./assets/contributions/analytics.svg" width="100%" alt="GitHub developer analytics: contribution totals, active days, latest 30 days, longest and snapshot streak, peak daily contributions, monthly totals and weekday distribution. Select to open GitHub activity."/></a></p>
+
 <p align="center"><img src="./assets/contributions/snake.svg" width="100%" alt="Live contribution metrics and orbit snake animation."/></p>
 
 <p align="center"><img src="./assets/contributions/city.svg" width="100%" alt="Live contribution city: daily contribution counts as isometric columns."/></p>
