@@ -110,13 +110,14 @@ def grid(days,total,mode):
     for d in days:
         x,y=ox+d.col*step,oy+d.row*step
         out.append(f'<rect x="{x}" y="{y}" width="10" height="10" rx="2" fill="{shade(d.count,max_count)}"><title>{d.date}: {d.count}</title></rect>')
-    # Travel along each complete row, then reverse through the same path; never teleport.
-    pts=[]
+    # Straight row segments need only endpoints, not individual cell centres.
+    # This preserves the same continuous serpentine geometry and duration.
+    left, right = ox+5, ox+(cols-1)*step+5
+    path = f"M{left} {oy+5}"
     for row in range(7):
-        x_range=range(cols) if row%2==0 else range(cols-1,-1,-1)
-        pts.extend((ox+x*step+5,oy+row*step+5) for x in x_range)
-    forward=pts
-    path="M"+" L".join(f"{x} {y}" for x,y in forward)
+        path += f"H{right if row%2==0 else left}"
+        if row < 6:
+            path += f"V{oy+(row+1)*step+5}"
     duration=27
     # Each loop is forward and back so the reset occurs at the same point.
     motion=f'<animateMotion dur="{duration}s" repeatCount="indefinite" path="{path}" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear" rotate="auto"/>'
@@ -156,8 +157,13 @@ def city(days,total):
         # Keep high columns below the header: baseline shifted 65px.
         y+=61; top+=61
         c=shade(d.count,max_count)
-        points=lambda ps:" ".join(f"{xx:.2f},{yy:.2f}" for xx,yy in ps)
-        out.append(f'<g><title>{d.date}: {d.count}</title><polygon points="{points([(x,y),(x+a,y+b),(x+a,top+b),(x,top)])}" fill="{c}" opacity=".68"/><polygon points="{points([(x+a,y+b),(x+1.65*a,y),(x+1.65*a,top),(x+a,top+b)])}" fill="{c}" opacity=".44"/><polygon points="{points([(x,top),(x+a,top+b),(x+1.65*a,top),(x+.65*a,top-b)])}" fill="{c}"/></g>')
+        # Inherit fill and use compact relative face paths, retaining each
+        # daily title and the original rendering order and face opacities.
+        f = lambda n: f"{n:.2f}".rstrip("0").rstrip(".")
+        d1=f"M{f(x)} {f(y)}l{f(a)} {f(b)}v{f(-height)}l{f(-a)} {f(-b)}Z"
+        d2=f"M{f(x+a)} {f(y+b)}l{f(.65*a)} {f(-b)}v{f(-height)}l{f(-.65*a)} {f(b)}Z"
+        d3=f"M{f(x)} {f(top)}l{f(a)} {f(b)} {f(.65*a)} {f(-b)} {-a:.2f} {f(-b)}Z"
+        out.append(f'<g fill="{c}"><title>{d.date}: {d.count}</title><path d="{d1}" opacity=".68"/><path d="{d2}" opacity=".44"/><path d="{d3}"/></g>')
     out.append(label(20,270,"Height and color encode daily contribution count • not repository count",10,MUTED))
     out.append("</svg>")
     return "\n".join(out)
