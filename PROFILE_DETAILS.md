@@ -159,15 +159,19 @@ The graphical dashboard presents GitHub's contribution calendar with total contr
 
 ## Engineering workflow
 
-| Stage | My approach |
-| :--- | :--- |
-| Requirements | Understand the problem, users, constraints and intended outcome before implementation. |
-| Planning | Break the system into smaller tasks, determine responsibilities and identify what must be verified. |
-| Design | Plan the interface, APIs, data models and the relationships between components. |
-| Development | Implement features incrementally, use version control and keep components maintainable. |
-| Testing | Verify functionality through unit tests, integration checks, edge cases and regression testing where applicable. |
-| Improvement | Review usability, correctness, responsiveness and performance; document limitations. |
-| Deployment | Prepare reliable builds and instructions when the project is ready for release. |
+My approach to practical software projects is iterative. The following stages and typical outputs are development goals, not claims that every project has completed every stage.
+
+| Stage | My approach | Typical output |
+| :--- | :--- | :--- |
+| Requirements | Understand users, goals and constraints; define scope and acceptance criteria. | Problem statement and requirements |
+| Planning | Break work into actionable tasks; identify priorities, dependencies and risks. | Task plan and verification checklist |
+| System design | Map data, APIs and component boundaries; plan interface flow and data models. | Architecture sketch and interface plan |
+| Implementation | Build small, maintainable features; use version control and review changes. | Working increments and commits |
+| Testing | Check unit and integration behavior, edge cases and regressions where applicable; reproduce and resolve defects. | Test results and known issues |
+| Improvement | Refine usability, correctness and performance; repeat tests after significant changes. | Verified fixes and documented limitations |
+| Deployment and documentation | Prepare repeatable builds, configuration and release notes when ready. | Release or prototype handover and setup instructions |
+
+If requirements change or checks fail, I revisit the relevant design or implementation stage. Before release, I aim to confirm core behavior, review limitations and document reproducible setup instructions. The exact process depends on project scope and maturity.
 
 ## Learning priorities and academic development
 
