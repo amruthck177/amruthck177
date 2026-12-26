@@ -33,7 +33,7 @@ q+=R(17,225,356,99)+lines(29,248,['Requirements → Planning → Design','Implem
 q+=heading(355,'Open to opportunities');
 q+=R(17,373,356,106)+lines(29,398,['Software and AI/ML internships','Academic & hackathon collaboration','Scoped freelance projects','Technical feedback and mentorship'],14,C.silver,20);
 q+='</svg>';fs.writeFileSync(path.join(OUT,'learning.svg'),q);
-for(const [id,label] of [['open','Mobile view'],['full','Full dashboard']]){
- const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="142" height="40" viewBox="0 0 142 40" role="img" aria-label="${label}"><title>${label}</title>${R(1,1,140,38,C.navy,'#2B455E',9)}<text x="71" y="25" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="650" fill="${C.white}" text-anchor="middle">${label}</text></svg>`;
+for(const [id,label] of [['open','Mobile'],['full','Full dashboard']]){
+ const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="118" height="32" viewBox="0 0 118 32" role="img" aria-label="${label}"><title>${label}</title><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D2038"/><stop offset="1" stop-color="#143252"/></linearGradient></defs><rect x="1" y="1" width="116" height="30" rx="8" fill="url(#b)" stroke="#2B4B6B"/><text x="59" y="20.5" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="650" fill="#E6F2FC" text-anchor="middle">${label}</text></svg>`;
  fs.writeFileSync(path.join(OUT,id+'.svg'),svg);
 }
