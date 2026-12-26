@@ -1,0 +1,162 @@
+"""Render original ACK contribution graphics from GitHub's public calendar.
+
+No extra packages, third-party stats services, PATs, or fabricated data.
+"""
+from __future__ import annotations
+import datetime as dt
+import html
+import json
+import os
+from pathlib import Path
+import sys
+import urllib.request
+from typing import NamedTuple
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "assets" / "contributions"
+QUERY = """query($login:String!) {
+  user(login:$login) { contributionsCollection {
+    contributionCalendar { totalContributions weeks {
+      contributionDays { date contributionCount weekday }
+    } }
+  } }
+}"""
+BLUE = ("#263649", "#164e71", "#087fae", "#00afe2", "#7ddfff")
+TEXT, MUTED, BG = "#e7f3ff", "#9aadc3", "#0c1523"
+
+class Day(NamedTuple):
+    col: int
+    row: int
+    date: str
+    count: int
+
+def fetch(login: str, token: str) -> dict:
+    if not token:
+        raise ValueError("GITHUB_TOKEN is required to query the public GitHub calendar.")
+    body = json.dumps({"query":QUERY,"variables":{"login":login}}).encode()
+    req = urllib.request.Request("https://api.github.com/graphql", data=body,
+        headers={"Authorization":"Bearer "+token, "Content-Type":"application/json",
+                 "User-Agent":"ACK-contribution-visualizer"})
+    with urllib.request.urlopen(req, timeout=30) as reply:
+        result = json.load(reply)
+    if result.get("errors"):
+        raise RuntimeError("GitHub GraphQL query failed; prior artwork will be retained.")
+    return result["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+
+def parse(calendar: dict) -> tuple[list[Day],int]:
+    days = []
+    for x, week in enumerate(calendar["weeks"]):
+        for day in week["contributionDays"]:
+            date = dt.date.fromisoformat(day["date"])
+            y = int(day["weekday"])
+            n = int(day["contributionCount"])
+            if not 0 <= y <= 6 or n < 0 or y != (date.weekday()+1)%7:
+                raise ValueError("Invalid contribution cell")
+            days.append(Day(x, y, date.isoformat(), n))
+    if not days or len({d.date for d in days}) != len(days):
+        raise ValueError("Calendar is empty or contains duplicate dates")
+    total = int(calendar["totalContributions"])
+    if total < 0 or sum(d.count for d in days) != total:
+        raise ValueError("Calendar total does not match the daily contribution counts")
+    return days,total
+
+def shade(count: int, maximum: int) -> str:
+    if count == 0:
+        return BLUE[0]
+    return BLUE[4 if maximum <= 1 else min(4,1+3*(count-1)//(maximum-1))]
+
+def label(x,y,text,size=12,color=TEXT,weight=400):
+    return f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" fill="{color}">{html.escape(str(text))}</text>'
+
+def frame(width,height,title,description):
+    return [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-label="{html.escape(title,quote=True)}">',
+        f'<title>{html.escape(title)}</title><desc>{html.escape(description)}</desc>',
+        '<style>text{font-family:system-ui,-apple-system,Segoe UI,sans-serif}.moving{display:inline}@media(prefers-reduced-motion:reduce){.moving{display:none}}</style>',
+        f'<rect width="{width}" height="{height}" rx="14" fill="{BG}"/>',
+        f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="13" fill="none" stroke="#26384c"/>']
+
+def grid(days,total,mode):
+    # Traverse the rectangular calendar in a continuous, alternating row path.
+    cols = max(d.col for d in days)+1
+    step, ox, oy = 12, 58, 64
+    width = max(720, ox+cols*step+20)
+    height = 184
+    max_count = max(d.count for d in days)
+    title = "ACK · Orbit Snake" if mode=="snake" else "ACK · Pixel Chase"
+    desc = f"{total} GitHub contributions from {days[0].date} to {days[-1].date}. Cyan intensity reflects contributions."
+    out=frame(width,height,title,desc)
+    out.extend([label(20,28,title,17,TEXT,700),label(20,45,f"{total:,} contributions • trailing year",10,MUTED)])
+    for row,word in [(1,"Mon"),(3,"Wed"),(5,"Fri")]:
+        out.append(label(20,oy+row*step+8,word,9,MUTED))
+    for d in days:
+        x,y=ox+d.col*step,oy+d.row*step
+        out.append(f'<rect x="{x}" y="{y}" width="10" height="10" rx="2" fill="{shade(d.count,max_count)}"><title>{d.date}: {d.count}</title></rect>')
+    # Travel along each complete row, then reverse through the same path; never teleport.
+    pts=[]
+    for row in range(7):
+        x_range=range(cols) if row%2==0 else range(cols-1,-1,-1)
+        pts.extend((ox+x*step+5,oy+row*step+5) for x in x_range)
+    forward=pts
+    path="M"+" L".join(f"{x} {y}" for x,y in forward)
+    duration=27
+    # Each loop is forward and back so the reset occurs at the same point.
+    motion=f'<animateMotion dur="{duration}s" repeatCount="indefinite" path="{path}" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear" rotate="auto"/>'
+    if mode=="snake":
+        out.append('<g class="moving">')
+        for j in range(5,0,-1):
+            delay=j*0.12
+            out.append(f'<circle r="{5-j*.45}" fill="#38c9f5" opacity="{1-j*.12}"><animateMotion begin="-{delay}s" dur="{duration}s" repeatCount="indefinite" path="{path}" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"/></circle>')
+        out.append(f'<g><circle r="5.25" fill="#dcf9ff"/><circle cx="2" cy="-1.6" r="1" fill="#063254"/>{motion}</g></g>')
+    else:
+        out.append(f'<g class="moving"><path fill="#ffd55d" d="M0 0 L5 -3 A6 6 0 1 0 5 3 Z"><animate attributeName="d" values="M0 0 L5 -3 A6 6 0 1 0 5 3 Z;M0 0 L6 -0.5 A6 6 0 1 0 6 0.5 Z;M0 0 L5 -3 A6 6 0 1 0 5 3 Z" dur=".35s" repeatCount="indefinite"/></path>{motion}</g>')
+    out.append(label(20,171,"Low",10,MUTED))
+    for i,color in enumerate(BLUE):
+        out.append(f'<rect x="{45+i*12}" y="161" width="10" height="10" rx="2" fill="{color}"/>')
+    out.append(label(109,171,"High",10,MUTED))
+    out.append(label(180,171,"Public contribution calendar • animated path",10,MUTED))
+    out.append("</svg>")
+    return "\n".join(out)
+
+def city(days,total):
+    cols=max(d.col for d in days)+1
+    W,H=760,285
+    max_count=max(d.count for d in days)
+    title="ACK · Contribution City"
+    desc=f"{total} contributions. Each column represents one day; taller columns indicate more activity."
+    out=frame(W,H,title,desc)
+    out.extend([label(20,28,title,17,TEXT,700),label(20,45,f"{total:,} contributions • each column is a day",10,MUTED)])
+    dx=min(11, (W-110)/(cols+6)); dy=3.3
+    ox=70; base_y=67
+    # Draw from the back to the front for natural occlusion.
+    for d in sorted(days,key=lambda q:q.col+q.row):
+        x=ox+d.col*dx-d.row*dx*.68
+        y=base_y+d.col*dy*.55+d.row*dy
+        a=dx*.86; b=dy*.9
+        height=2+67*(d.count/max(max_count,1))**.6 if d.count else 1
+        top=y-height
+        # Keep high columns below the header: baseline shifted 65px.
+        y+=61; top+=61
+        c=shade(d.count,max_count)
+        points=lambda ps:" ".join(f"{xx:.2f},{yy:.2f}" for xx,yy in ps)
+        out.append(f'<g><title>{d.date}: {d.count}</title><polygon points="{points([(x,y),(x+a,y+b),(x+a,top+b),(x,top)])}" fill="{c}" opacity=".68"/><polygon points="{points([(x+a,y+b),(x+1.65*a,y),(x+1.65*a,top),(x+a,top+b)])}" fill="{c}" opacity=".44"/><polygon points="{points([(x,top),(x+a,top+b),(x+1.65*a,top),(x+.65*a,top-b)])}" fill="{c}"/></g>')
+    out.append(label(20,270,"Height and color encode daily contribution count • not repository count",10,MUTED))
+    out.append("</svg>")
+    return "\n".join(out)
+
+def write(calendar: dict, out: Path=OUT):
+    days,total=parse(calendar)
+    rendered={"snake.svg":grid(days,total,"snake"),"pacman.svg":grid(days,total,"pacman"),"city.svg":city(days,total)}
+    out.mkdir(parents=True,exist_ok=True)
+    for name,content in rendered.items():
+        temp=out/(name+".tmp")
+        temp.write_text(content,encoding="utf-8")
+        temp.replace(out/name)
+    print(f"Rendered {len(rendered)} graphics using {len(days)} days and {total} actual contributions.")
+
+if __name__=="__main__":
+    login=os.environ.get("GITHUB_OWNER","amruthck177")
+    if len(sys.argv)==2:
+        with open(sys.argv[1],encoding="utf-8") as f:
+            write(json.load(f))
+    else:
+        write(fetch(login,os.environ.get("GITHUB_TOKEN","")))
