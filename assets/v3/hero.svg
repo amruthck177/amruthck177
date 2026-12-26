@@ -1,36 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="330" viewBox="0 0 760 330" role="img" aria-label="Amruth C K, ACK Intelligence OS. Artificial Intelligence and Machine Learning engineering student, Yenepoya Institute of Technology. Learning software engineering and building practical applications.">
-<title>Amruth C K | ACK Intelligence OS</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="300" viewBox="0 0 760 300" role="img" aria-label="Amruth C K, ACK personal brand. Artificial Intelligence and Machine Learning engineering student, Yenepoya Institute of Technology. Learning software engineering and building practical applications.">
+<title>Amruth C K | Developer profile</title>
 <defs>
  <linearGradient id="body" x1="0" y1="0" x2="1" y2=".85"><stop stop-color="#07111F"/><stop offset=".55" stop-color="#0B1B30"/><stop offset="1" stop-color="#10253F"/></linearGradient>
  <radialGradient id="glow"><stop stop-color="#00B4F0" stop-opacity=".17"/><stop offset="1" stop-color="#00B4F0" stop-opacity="0"/></radialGradient>
  <linearGradient id="accent"><stop stop-color="#00B4F0" stop-opacity="0"/><stop offset=".3" stop-color="#00B4F0"/><stop offset=".7" stop-color="#C0C9D4"/><stop offset="1" stop-color="#00B4F0" stop-opacity="0"/></linearGradient>
  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#3c6386" stroke-opacity=".13" stroke-width=".6"/></pattern>
- <clipPath id="shell"><rect x="1" y="1" width="758" height="328" rx="21"/></clipPath>
- <clipPath id="typing"><rect width="410" height="24" x="28" y="210"><animate attributeName="width" values="0;410;410" keyTimes="0;.36;1" dur="5s" fill="freeze"/></rect></clipPath>
+ <clipPath id="shell"><rect x="1" y="1" width="758" height="298" rx="21"/></clipPath>
+ <clipPath id="typing"><rect width="410" height="24" x="28" y="180"><animate attributeName="width" values="0;410;410" keyTimes="0;.36;1" dur="5s" fill="freeze"/></rect></clipPath>
 </defs>
 <style>text{font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}.typing{clip-path:url(#typing)}@media(prefers-reduced-motion:reduce){.neural-motion,.logo-motion{display:none}.typing{clip-path:none}}</style>
 <g clip-path="url(#shell)">
- <rect width="760" height="330" fill="url(#body)"/>
- <path d="M0 0H760V330H0Z" fill="url(#grid)" opacity=".55"/>
+ <rect width="760" height="300" fill="url(#body)"/>
+ <path d="M0 0H760V300H0Z" fill="url(#grid)" opacity=".55"/>
  <ellipse cx="598" cy="169" rx="223" ry="185" fill="url(#glow)"/>
  <g fill="none" stroke="#3B789B" stroke-width=".8" opacity=".23">
-  <ellipse cx="598" cy="164" rx="154" ry="104" transform="rotate(-18 598 164)"/>
+  <ellipse cx="598" cy="164" rx="154" ry="74" transform="rotate(-18 598 164)"/>
   <ellipse cx="598" cy="164" rx="173" ry="72" transform="rotate(28 598 164)"/>
   <path d="M456 80L509 104L535 54L620 72L682 48L724 100L693 147L746 200L690 252L622 222L582 275L512 254L460 205L488 166Z"/>
   <path d="M509 104L620 72L693 147L622 222L512 254L488 166L535 54M682 48L693 147L690 252M460 205L622 222L746 200"/>
  </g>
  <g fill="#67D5FF" opacity=".55">
-  <circle cx="509" cy="104" r="2"/><circle cx="535" cy="54" r="2.4"/><circle cx="620" cy="72" r="2"/><circle cx="682" cy="48" r="2.6"/><circle cx="724" cy="100" r="2"/><circle cx="693" cy="147" r="2.6"/><circle cx="746" cy="200" r="2.1"/><circle cx="690" cy="252" r="2.4"/><circle cx="622" cy="222" r="2"/><circle cx="582" cy="275" r="2.2"/><circle cx="512" cy="254" r="2.6"/><circle cx="488" cy="166" r="2"/>
+  <circle cx="509" cy="74" r="2"/><circle cx="535" cy="54" r="2.4"/><circle cx="620" cy="72" r="2"/><circle cx="682" cy="48" r="2.6"/><circle cx="724" cy="100" r="2"/><circle cx="693" cy="147" r="2.6"/><circle cx="746" cy="200" r="2.1"/><circle cx="690" cy="252" r="2.4"/><circle cx="622" cy="222" r="2"/><circle cx="582" cy="275" r="2.2"/><circle cx="512" cy="254" r="2.6"/><circle cx="488" cy="166" r="2"/>
  </g>
  <g class="neural-motion"><circle r="2.8" fill="#E0F7FF"><animateMotion path="M509 104 L620 72 L693 147 L622 222 L512 254 L488 166 L509 104" dur="9s" repeatCount="indefinite"/></circle><circle r="2.2" fill="#00B4F0"><animateMotion path="M682 48 L724 100 L693 147 L746 200 L690 252 L622 222 L693 147 L682 48" dur="11s" repeatCount="indefinite"/></circle></g>
- <path d="M28 63H732" stroke="#203953"/>
- <rect x="28" y="27" width="3" height="18" rx="1.5" fill="#00b4f0"/>
- <text x="41" y="42" fill="#F5F7FA" font-size="14" font-weight="700" letter-spacing=".9">ACK INTELLIGENCE OS</text>
- <text x="28" y="104" fill="#7DDFFF" font-size="13" font-weight="650" letter-spacing=".5">AI &amp; ML ENGINEERING STUDENT</text>
- <text x="27" y="153" fill="#F5F7FA" font-size="44" font-weight="780" letter-spacing="-1.6">Amruth C K</text>
- <text x="29" y="184" fill="#C0C9D4" font-size="17" font-weight="550">Aspiring software engineer &amp; AI/ML developer</text>
- <g class="typing"><text x="29" y="227" fill="#7ddfff" font-size="15" font-family="monospace" font-weight="550">Learn continuously. Build practical applications.</text></g>
- <svg x="457" y="69" width="276" height="199" viewBox="235 125 1070 770" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <text x="28" y="74" fill="#7DDFFF" font-size="13" font-weight="650" letter-spacing=".5">AI &amp; ML ENGINEERING STUDENT</text>
+ <text x="27" y="123" fill="#F5F7FA" font-size="44" font-weight="780" letter-spacing="-1.6">Amruth C K</text>
+ <text x="29" y="154" fill="#C0C9D4" font-size="17" font-weight="550">Aspiring software engineer &amp; AI/ML developer</text>
+ <g class="typing"><text x="29" y="197" fill="#7ddfff" font-size="15" font-family="monospace" font-weight="550">Learn continuously. Build practical applications.</text></g>
+ <svg x="457" y="45" width="276" height="199" viewBox="235 125 1070 770" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <title>ACK — Amruth C K</title><desc>Original selected monogram with a seamless orbit highlight and metallic reflection.</desc>
 <defs>
 <mask id="blue" maskUnits="userSpaceOnUse" x="0" y="0" width="1536" height="1024" mask-type="alpha"><image width="1536" height="1024" xlink:href="data:image/png;base64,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"/></mask>
@@ -42,10 +39,10 @@
 <g class="logo-motion" mask="url(#blue)"><g><rect x="-240" y="-400" width="240" height="2000" fill="url(#blue-glint)" transform="skewX(-15)"/><animateTransform attributeName="transform" type="translate" values="-300 0;1900 0;1900 0" keyTimes="0;.82;1" dur="4s" repeatCount="indefinite"/></g></g>
 <g class="logo-motion" mask="url(#silver)"><g><rect x="-360" y="-400" width="360" height="2000" fill="url(#silver-glint)" transform="skewX(-20)"/><animateTransform attributeName="transform" type="translate" values="-400 0;-400 0;2000 0;2000 0" keyTimes="0;.16;.94;1" dur="4s" repeatCount="indefinite"/></g></g>
 </svg>
- <path d="M28 267H432" stroke="#28475e"/>
- <text x="29" y="290" fill="#F5F7FA" font-size="13" font-weight="650">Yenepoya Institute of Technology</text>
- <text x="29" y="309" fill="#9dafc2" font-size="12">B.Tech · Artificial Intelligence &amp; ML · 2024–2028 (expected)</text>
- <rect x="25" y="325" width="710" height="2" rx="1" fill="url(#accent)" opacity=".8"/>
+ <path d="M28 237H432" stroke="#28475e"/>
+ <text x="29" y="260" fill="#F5F7FA" font-size="13" font-weight="650">Yenepoya Institute of Technology</text>
+ <text x="29" y="279" fill="#9dafc2" font-size="12">B.Tech · Artificial Intelligence &amp; ML · 2024–2028 (expected)</text>
+ <rect x="25" y="295" width="710" height="2" rx="1" fill="url(#accent)" opacity=".8"/>
 </g>
-<rect x="1" y="1" width="758" height="328" rx="21" fill="none" stroke="#304A65"/>
+<rect x="1" y="1" width="758" height="298" rx="21" fill="none" stroke="#304A65"/>
 </svg>
