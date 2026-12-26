@@ -1,20 +1,28 @@
+<a name="ack-top"></a>
+
 <p align="center"><img src="./assets/v3/hero.svg" width="100%" alt="ACK Intelligence OS — Amruth C K, AI and ML engineering student and aspiring software engineer"/></p>
 
 <p align="center">
-  <a href="#ack-about"><img src="./assets/v3/about.svg" width="15.5%" alt="About"/></a>
-  <a href="#ack-skills"><img src="./assets/v3/skills.svg" width="15.5%" alt="Skills"/></a>
-  <a href="#ack-projects"><img src="./assets/v3/projects.svg" width="15.5%" alt="Projects"/></a>
-  <a href="#ack-analytics"><img src="./assets/v3/analytics.svg" width="15.5%" alt="Analytics"/></a>
-  <a href="#ack-learning"><img src="./assets/v3/learning.svg" width="15.5%" alt="Learning"/></a>
-  <a href="#ack-contact"><img src="./assets/v3/contact.svg" width="15.5%" alt="Contact"/></a>
+  <a href="#ack-about"><img src="./assets/v3/about.svg" width="30%" alt="About"/></a>
+  <a href="#ack-skills"><img src="./assets/v3/skills.svg" width="30%" alt="Skills"/></a>
+  <a href="#ack-projects"><img src="./assets/v3/projects.svg" width="30%" alt="Projects"/></a>
 </p>
 
 <p align="center">
-  <a href="https://amruth-c-k.pages.dev/"><img src="./assets/v3/portfolio.svg" width="18%" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/amruthck22/"><img src="./assets/v3/linkedin.svg" width="18%" alt="LinkedIn"/></a>
-  <a href="https://amruth-c-k.pages.dev/resume"><img src="./assets/v3/resume.svg" width="18%" alt="Resume"/></a>
-  <a href="mailto:amruthck123@gmail.com"><img src="./assets/v3/email.svg" width="18%" alt="Email"/></a>
-  <a href="./PROFILE_DETAILS.md"><img src="./assets/v3/text-version.svg" width="18%" alt="Text version"/></a>
+  <a href="#ack-analytics"><img src="./assets/v3/analytics.svg" width="30%" alt="Analytics"/></a>
+  <a href="#ack-learning"><img src="./assets/v3/learning.svg" width="30%" alt="Learning"/></a>
+  <a href="#ack-contact"><img src="./assets/v3/contact.svg" width="30%" alt="Contact"/></a>
+</p>
+
+<p align="center">
+  <a href="https://amruth-c-k.pages.dev/"><img src="./assets/v3/portfolio.svg" width="30%" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/amruthck22/"><img src="./assets/v3/linkedin.svg" width="30%" alt="LinkedIn"/></a>
+  <a href="https://amruth-c-k.pages.dev/resume"><img src="./assets/v3/resume.svg" width="30%" alt="Resume"/></a>
+</p>
+
+<p align="center">
+  <a href="mailto:amruthck123@gmail.com"><img src="./assets/v3/email.svg" width="30%" alt="Email"/></a>
+  <a href="./PROFILE_DETAILS.md"><img src="./assets/v3/text-version.svg" width="30%" alt="Text version"/></a>
 </p>
 
 <a name="ack-about"></a>
@@ -83,4 +91,4 @@
 
 <p align="center"><a href="mailto:amruthck123@gmail.com"><img src="./assets/v3/contact/email.svg" width="100%" alt="Send email"/></a></p>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=amruthck177&amp;label=Profile%20Views&amp;color=10253f&amp;style=for-the-badge" alt="Profile view counter"/></p>
+<p align="center"><a href="#ack-top"><img src="./assets/v3/footer.svg" width="100%" alt="ACK Intelligence OS — Amruth C K. Learn continuously, build thoughtfully, improve with evidence. Back to top."/></a></p>
