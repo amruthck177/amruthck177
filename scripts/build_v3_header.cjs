@@ -35,7 +35,7 @@ const hero=`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.o
  ${logo}
  <path d="M28 237H432" stroke="#28475e"/>
  <text x="29" y="260" fill="#F5F7FA" font-size="13" font-weight="650">Yenepoya Institute of Technology</text>
- <text x="29" y="279" fill="#9dafc2" font-size="12">B.Tech · Artificial Intelligence &amp; ML · 2024–2028 (expected)</text>
+ <text x="29" y="279" fill="#9dafc2" font-size="12">B.E. in Artificial Intelligence &amp; Machine Learning · 2024–2028 (expected)</text>
  <rect x="25" y="295" width="710" height="2" rx="1" fill="url(#accent)" opacity=".8"/>
 </g>
 <rect x="1" y="1" width="758" height="298" rx="21" fill="none" stroke="#304A65"/>

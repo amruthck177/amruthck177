@@ -23,7 +23,7 @@ ${R(434,91,300,199,'url(#academic)','#294861')}
 ${icon('education',449,104)}
 ${T(495,119,'Academic profile',16,C.white,700)}
 ${T(495,136,'Undergraduate student',11,C.muted,500)}
-${T(449,166,'B.Tech · Artificial Intelligence & ML',14,C.white,650)}
+${T(449,166,'B.E. in Artificial Intelligence & ML',14,C.white,650)}
 ${T(449,188,'Yenepoya Institute of Technology',13,C.silver,500)}
 ${R(449,205,268,33,'#0C192A','#27445F',8)}
 ${T(463,226,'2024',14,C.bright,700)}${T(583,226,'2028 (expected)',13,C.white,600)}
@@ -52,5 +52,5 @@ direction.forEach(([title,a],i)=>{
  s+=R(x,y,225,82,C.navy,'#294861',11)+T(x+14,y+25,title,14,C.bright,700)+L(x+14,y+47,a,13,C.silver,17);
 });
 s+=R(26,684,708,30,'#0C192A','#203953',8)+T(40,703,'Learning through coursework, personal projects and team collaborations.',12,C.muted,500);
-const result=`<svg xmlns="http://www.w3.org/2000/svg" width="760" height="731" viewBox="0 0 760 731" role="img" aria-label="About Amruth C K: B.Tech AI and ML student at Yenepoya Institute of Technology, 2024 to 2028 expected. AI and ML, full-stack development, academic automation and problem solving. Goals: Python, DSA, ML fundamentals, project delivery and collaboration."><title>ACK Developer Overview</title><style>text{font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}</style>${s}</svg>`;
+const result=`<svg xmlns="http://www.w3.org/2000/svg" width="760" height="731" viewBox="0 0 760 731" role="img" aria-label="About Amruth C K: B.E. in Artificial Intelligence &amp; Machine Learning student at Yenepoya Institute of Technology, 2024 to 2028 expected. AI and ML, full-stack development, academic automation and problem solving. Goals: Python, DSA, ML fundamentals, project delivery and collaboration."><title>ACK Developer Overview</title><style>text{font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}</style>${s}</svg>`;
 fs.writeFileSync(path.join(OUT,'overview.svg'),result);

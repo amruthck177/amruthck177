@@ -17,7 +17,7 @@ const projects=[
  ['ACK Portfolio','Personal developer portfolio.']
 ];
 let s=shell(966,'Amruth C K — compact mobile dashboard','AI and ML engineering student, Yenepoya Institute of Technology, 2024–2028 expected. Aspiring software engineer. Technology ecosystem and seven project summaries. For detailed case studies, analytics and workflow use the full dashboard.');
-s+=T(17,42,'Amruth C K',30,C.white,760)+lines(17,68,['AI/ML engineering student','Aspiring software engineer'],16,C.silver,22)+T(17,118,'Yenepoya Institute of Technology',14,C.silver,550)+T(17,138,'B.Tech AI/ML · 2024–2028 (expected)',13,C.muted);
+s+=T(17,42,'Amruth C K',30,C.white,760)+lines(17,68,['AI/ML engineering student','Aspiring software engineer'],16,C.silver,22)+T(17,118,'Yenepoya Institute of Technology',14,C.silver,550)+T(17,138,'B.E. in AI & ML · 2024–2028 (expected)',13,C.muted);
 s+=heading(174,'Technology ecosystem');
 const skills=[['Programming','Python, JavaScript, TypeScript'],['Frontend','HTML, CSS, React, Vite, Tailwind'],['Backend & data','FastAPI, Flask, Node.js, Express'],['Databases','MySQL, SQLite, MongoDB'],['Applied AI & tools','Gemini, OR-Tools, pandas, Git, pytest']];
 for(const [i,[title,detail]] of skills.entries()){const y=192+i*64;s+=R(17,y,356,56)+T(29,y+20,title,14,C.cyan,700)+T(29,y+40,detail,14,C.silver)}

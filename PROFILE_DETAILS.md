@@ -4,7 +4,7 @@ This text version preserves the detailed profile for reading, searching and assi
 
 ## About me
 
-I am Amruth C K, a B.Tech Artificial Intelligence and Machine Learning student at Yenepoya Institute of Technology (2024–2028, expected). I am interested in how software engineering and AI can solve practical problems, from academic planning and automation to web applications and intelligent systems.
+I am Amruth C K, pursuing a B.E. in Artificial Intelligence & Machine Learning at Yenepoya Institute of Technology (2024–2028, expected). I am interested in how software engineering and AI can solve practical problems, from academic planning and automation to web applications and intelligent systems.
 
 I learn by building projects, understanding how the components work together, testing the resulting systems and improving them. My current goal is to strengthen my software engineering and AI/ML foundations while gaining experience with real-world development.
 
