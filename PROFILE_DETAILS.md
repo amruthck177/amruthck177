@@ -153,7 +153,9 @@ The technologies below reflect tools I have used in projects and coursework. I a
 
 The contribution graphics show the GitHub calendar and use a decorative animated path. A GitHub Actions workflow refreshes them daily once merged to the default branch.
 
-## Additional GitHub statistics and language breakdown
+## GitHub developer analytics
+
+The graphical dashboard presents GitHub's contribution calendar with total contributions, active days, contributions during the latest 30 calendar days, longest streak, streak at the snapshot date, peak daily contributions, monthly totals and weekday distribution. Month boundaries can be partial; GitHub contributions are not synonymous with commits. The animated snake, city and pixel chase all visualize the same daily counts. Visit [my GitHub profile](https://github.com/amruthck177) for the current activity calendar; no unverified language percentages or proficiency ratings are shown.
 
 ## Engineering workflow
 
