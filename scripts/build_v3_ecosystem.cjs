@@ -3,7 +3,7 @@ const OUT=path.resolve(__dirname,'../assets/v3');fs.mkdirSync(OUT,{recursive:tru
 const C={white:'#F5F7FA',silver:'#C0C9D4',muted:'#9DAFC2',cyan:'#7DDFFF',blue:'#00B4F0',card:'#0C192A',navy:'#10253F',border:'#203953'};
 const e=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 const R=(x,y,w,h,fill=C.card,stroke=C.border,r=12)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" stroke="${stroke}"/>`;
-const T=(x,y,text,size=14,fill=C.white,weight=400,extra='')=>`<text x="${x}" y="${y}" font-size="${size}" font-weight="${weight}" fill="${fill}" ${extra}>${e(text)}</text>`;
+const T=(x,y,text,size=14,fill=C.white,weight=400,extra='')=>`<text x="${x}" y="${y}" font-size="${size}"${weight===400?'':` font-weight="${weight}"`} fill="${fill}"${extra?' '+extra:''}>${e(text)}</text>`;
 const L=(x,y,arr,size=13,fill=C.silver,lead=18)=>arr.map((s,i)=>T(x,y+i*lead,s,size,fill)).join('');
 const icons={code:'M8 5L2 12L8 19 M16 5L22 12L16 19 M14 3L10 21',front:'M3 4H21V20H3Z M3 9H21 M6 6.5H7 M10 6.5H11 M7 13H17 M7 16H13',server:'M3 3H21V10H3Z M3 14H21V21H3Z M6 6.5H7 M6 17.5H7 M10 6.5H18 M10 17.5H18',data:'M3 7C3 1 21 1 21 7C21 13 3 13 3 7Z M3 7V17C3 23 21 23 21 17V7 M3 12C3 18 21 18 21 12',ai:'M12 3V7 M12 17V21 M3 12H7 M17 12H21 M7 7L9 9 M15 15L17 17 M7 17L9 15 M15 9L17 7 M12 8L16 12L12 16L8 12Z',tools:'M6 3A5 5 0 0 0 11 10L20 19L17 22L8 13A5 5 0 0 1 3 6L7 10L10 7Z'};
 const I=(name,x,y)=>R(x,y,35,35,'#102B43','#26506C',9)+`<g transform="translate(${x+6} ${y+6})" fill="none" stroke="${C.cyan}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[name]}"/></g>`;

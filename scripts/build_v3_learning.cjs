@@ -2,7 +2,7 @@ const fs=require('fs'),path=require('path');
 const OUT=path.resolve(__dirname,'../assets/v3/learning');fs.mkdirSync(OUT,{recursive:true});
 const C={white:'#F5F7FA',silver:'#C0C9D4',muted:'#9DAFC2',cyan:'#7DDFFF',blue:'#00B4F0',panel:'#0C192A',navy:'#10253F',border:'#203953'};
 const E=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-const T=(x,y,v,n=13,c=C.silver,w=400,anchor='start')=>`<text x="${x}" y="${y}" font-size="${n}" font-weight="${w}" fill="${c}" text-anchor="${anchor}">${E(v)}</text>`;
+const T=(x,y,v,n=13,c=C.silver,w=400,anchor='start')=>`<text x="${x}" y="${y}" font-size="${n}"${w===400?'':` font-weight="${w}"`} fill="${c}" text-anchor="${anchor}">${E(v)}</text>`;
 const R=(x,y,w,h,fill=C.panel,stroke=C.border,r=11)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" stroke="${stroke}"/>`;
 const L=(x,y,lines,n=13,c=C.silver,step=19)=>lines.map((s,i)=>T(x,y+i*step,s,n,c)).join('');
 const line=(x1,y1,x2,y2,color=C.border,w=1)=>`<path d="M${x1} ${y1}H${x2}V${y2}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round"/>`;

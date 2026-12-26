@@ -36,9 +36,7 @@
 
 <a name="ack-projects"></a>
 
-<p align="center"><img src="./assets/v3/projects/intro.svg" width="100%" alt="Project showcase: eight project case studies with schematic system overviews, not screenshots."/></p>
-
-<p align="center"><a href="https://github.com/amruthck177/GradePilot"><img src="./assets/v3/projects/gradepilot.svg" width="100%" alt="GradePilot: Development-stage student academic planning MVP. View project details."/></a></p>
+<p align="center"><img src="./assets/v3/projects/intro.svg" width="100%" alt="Project showcase: seven project case studies with schematic system overviews, not screenshots."/></p>
 
 <p align="center"><a href="https://amruth-c-k.pages.dev/projects"><img src="./assets/v3/projects/attendance.svg" width="100%" alt="Digital Attendance System: Private academic team project overview. View project details."/></a></p>
 
@@ -85,6 +83,8 @@
 <p align="center"><a href="https://github.com/amruthck177/space_escaper"><img src="./assets/v3/additional/space-escaper.svg" width="100%" alt="Space Escaper: A browser arcade shooter with asteroids, power-ups and leaderboards. View source repository."/></a></p>
 
 <p align="center"><a href="https://github.com/amruthck177/DEADBEEF"><img src="./assets/v3/additional/deadbeef.svg" width="100%" alt="DEADBEEF: A browser survival game with escalating hazards and accessibility controls. View source repository."/></a></p>
+
+<p align="center"><a href="https://github.com/amruthck177/GradePilot"><img src="./assets/v3/additional/gradepilot.svg" width="100%" alt="GradePilot: In development — VTU academic planning MVP (FastAPI/SQLite); integration pending. View source repository."/></a></p>
 
 <p align="center"><img src="./assets/v3/workflow.svg" width="100%" alt="Seven-stage engineering workflow: requirements, planning, system design, implementation, testing, improvement and deployment documentation. Each stage identifies a typical output; feedback and testing can return work to an earlier stage."/></p>
 

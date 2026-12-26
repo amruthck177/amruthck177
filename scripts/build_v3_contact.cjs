@@ -2,7 +2,7 @@ const fs=require('fs'),path=require('path');
 const OUT=path.resolve(__dirname,'../assets/v3/contact');fs.mkdirSync(OUT,{recursive:true});
 const C={white:'#F5F7FA',silver:'#C0C9D4',muted:'#9DAFC2',cyan:'#7DDFFF',blue:'#00B4F0',panel:'#0C192A',navy:'#10253F',stroke:'#203953',border:'#304A65'};
 const E=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-const T=(x,y,t,n=13,c=C.silver,w=400,a='start')=>`<text x="${x}" y="${y}" font-size="${n}" font-weight="${w}" fill="${c}" text-anchor="${a}">${E(t)}</text>`;
+const T=(x,y,t,n=13,c=C.silver,w=400,a='start')=>`<text x="${x}" y="${y}" font-size="${n}"${w===400?'':` font-weight="${w}"`} fill="${c}" text-anchor="${a}">${E(t)}</text>`;
 const R=(x,y,w,h,fill=C.panel,stroke=C.stroke,r=11)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" stroke="${stroke}"/>`;
 const L=(x,y,arr,n=13,c=C.silver,lead=19)=>arr.map((t,i)=>T(x,y+i*lead,t,n,c)).join('');
 const icons={

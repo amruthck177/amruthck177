@@ -67,12 +67,13 @@ def shade(count: int, maximum: int) -> str:
     return BLUE[4 if maximum <= 1 else min(4,1+3*(count-1)//(maximum-1))]
 
 def label(x,y,text,size=12,color=TEXT,weight=400):
-    return f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" fill="{color}">{html.escape(str(text))}</text>'
+    fw = "" if weight == 400 else f' font-weight="{weight}"'
+    return f'<text x="{x}" y="{y}" font-size="{size}"{fw} fill="{color}">{html.escape(str(text))}</text>'
 
-def frame(width,height,title,description):
+def frame(width,height,title,description,extra_css=""):
     return [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-label="{html.escape(title,quote=True)}">',
         f'<title>{html.escape(title)}</title><desc>{html.escape(description)}</desc>',
-        '<style>text{font-family:system-ui,-apple-system,Segoe UI,sans-serif}.moving{display:inline}@media(prefers-reduced-motion:reduce){.moving{display:none}}</style>',
+        f'<style>text{{font-family:system-ui,-apple-system,Segoe UI,sans-serif}}{extra_css}</style>',
         f'<rect width="{width}" height="{height}" rx="14" fill="{BG}"/>',
         f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="13" fill="none" stroke="#203953"/>']
 
@@ -85,7 +86,7 @@ def grid(days,total,mode):
     max_count = max(d.count for d in days)
     title = "ACK · Orbit Snake" if mode=="snake" else "ACK · Pixel Chase"
     desc = f"{total} GitHub contributions from {days[0].date} to {days[-1].date}. Cyan intensity reflects contributions."
-    out=frame(width,height,title,desc)
+    out=frame(width,height,title,desc,".moving{display:inline}@media(prefers-reduced-motion:reduce){.moving{display:none}}")
     out.extend([label(25,35,title,21,TEXT,700),label(25,55,f"GitHub activity • {days[0].date} to {days[-1].date}",12,MUTED)])
     sorted_days=sorted(days,key=lambda d:d.date)
     streak=best=active=0
@@ -143,7 +144,7 @@ def city(days,total):
     max_count=max(d.count for d in days)
     title="ACK · Contribution City"
     desc=f"{total} contributions. Each column represents one day; taller columns indicate more activity."
-    out=frame(W,H,title,desc)
+    out=frame(W,H,title,desc,".a{opacity:.68}.b{opacity:.44}")
     out.extend([label(25,35,title,21,TEXT,700),label(25,55,f"{total:,} contributions • each column is a day",12,MUTED)])
     dx=min(11, (W-110)/(cols+6)); dy=3.3
     ox=70; base_y=67
@@ -163,7 +164,7 @@ def city(days,total):
         d1=f"M{f(x)} {f(y)}l{f(a)} {f(b)}v{f(-height)}l{f(-a)} {f(-b)}Z"
         d2=f"M{f(x+a)} {f(y+b)}l{f(.65*a)} {f(-b)}v{f(-height)}l{f(-.65*a)} {f(b)}Z"
         d3=f"M{f(x)} {f(top)}l{f(a)} {f(b)} {f(.65*a)} {f(-b)} {-a:.2f} {f(-b)}Z"
-        out.append(f'<g fill="{c}"><title>{d.date}: {d.count}</title><path d="{d1}" opacity=".68"/><path d="{d2}" opacity=".44"/><path d="{d3}"/></g>')
+        out.append(f'<g fill="{c}"><title>{d.date}: {d.count}</title><path d="{d1}" class="a"/><path d="{d2}" class="b"/><path d="{d3}"/></g>')
     out.append(label(20,270,"Height and color encode daily contribution count • not repository count",10,MUTED))
     out.append("</svg>")
     return "\n".join(out)
@@ -174,7 +175,7 @@ def write(calendar: dict, out: Path=OUT):
     out.mkdir(parents=True,exist_ok=True)
     for name,content in rendered.items():
         temp=out/(name+".tmp")
-        temp.write_text(content,encoding="utf-8")
+        temp.write_text(content,encoding="utf-8",newline="\n")
         temp.replace(out/name)
     print(f"Rendered {len(rendered)} graphics using {len(days)} days and {total} actual contributions.")
 

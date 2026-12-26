@@ -42,7 +42,9 @@ def draw(days, total):
     def rect(x,y,w,h,r=8,fill=C['panel'],stroke=C['stroke']):
         parts.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{fill}" stroke="{stroke}"/>')
     def txt(x,y,value,size=12,color=C['silver'],weight=400,anchor='start'):
-        parts.append(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" fill="{color}" text-anchor="{anchor}">{html.escape(str(value))}</text>')
+        fw = '' if weight == 400 else f' font-weight="{weight}"'
+        ta = '' if anchor == 'start' else f' text-anchor="{anchor}"'
+        parts.append(f'<text x="{x}" y="{y}" font-size="{size}"{fw} fill="{color}"{ta}>{html.escape(str(value))}</text>')
     desc = f"{total} contributions, {s['active']} active days, {s['recent']} contributions in the latest 30 calendar days, {s['longest']} day longest streak, {s['current']} day current streak through {s['last']}, and {s['peak']} contributions on the highest activity day. Calendar range {s['first']} to {s['last']}."
     parts.extend(['<svg xmlns="http://www.w3.org/2000/svg" width="760" height="518" viewBox="0 0 760 518" role="img" aria-label="Developer analytics, GitHub contribution trends">',
                   '<title>Developer analytics</title>',f'<desc>{html.escape(desc)}</desc>',

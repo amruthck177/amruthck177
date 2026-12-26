@@ -3,37 +3,37 @@
 <desc>99 contributions, 30 active days, 34 contributions in the latest 30 calendar days, 5 day longest streak, 1 day current streak through 2026-12-26, and 12 contributions on the highest activity day. Calendar range 2025-12-21 to 2026-12-26.</desc>
 <style>text{font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}</style>
 <rect x="1" y="1" width="758" height="516" rx="19" fill="#07111F" stroke="#304A65"/>
-<text x="25" y="35" font-size="23" font-weight="700" fill="#F5F7FA" text-anchor="start">Developer analytics</text>
-<text x="25" y="55" font-size="12" font-weight="400" fill="#9DAFC2" text-anchor="start">GitHub contribution calendar • 2025-12-21 to 2026-12-26</text>
+<text x="25" y="35" font-size="23" font-weight="700" fill="#F5F7FA">Developer analytics</text>
+<text x="25" y="55" font-size="12" fill="#9DAFC2">GitHub contribution calendar • 2025-12-21 to 2026-12-26</text>
 <rect x="25" y="71" width="232" height="56" rx="8" fill="#10253F" stroke="#203953"/>
-<text x="38" y="97" font-size="23" font-weight="700" fill="#7DDFFF" text-anchor="start">99</text>
-<text x="38" y="114" font-size="12" font-weight="400" fill="#9DAFC2" text-anchor="start">Contributions</text>
+<text x="38" y="97" font-size="23" font-weight="700" fill="#7DDFFF">99</text>
+<text x="38" y="114" font-size="12" fill="#9DAFC2">Contributions</text>
 <rect x="264" y="71" width="232" height="56" rx="8" fill="#10253F" stroke="#203953"/>
-<text x="277" y="97" font-size="23" font-weight="700" fill="#7DDFFF" text-anchor="start">30</text>
-<text x="277" y="114" font-size="12" font-weight="400" fill="#9DAFC2" text-anchor="start">Active days</text>
+<text x="277" y="97" font-size="23" font-weight="700" fill="#7DDFFF">30</text>
+<text x="277" y="114" font-size="12" fill="#9DAFC2">Active days</text>
 <rect x="503" y="71" width="232" height="56" rx="8" fill="#10253F" stroke="#203953"/>
-<text x="516" y="97" font-size="23" font-weight="700" fill="#7DDFFF" text-anchor="start">34</text>
-<text x="516" y="114" font-size="12" font-weight="400" fill="#9DAFC2" text-anchor="start">Latest 30 days</text>
+<text x="516" y="97" font-size="23" font-weight="700" fill="#7DDFFF">34</text>
+<text x="516" y="114" font-size="12" fill="#9DAFC2">Latest 30 days</text>
 <rect x="25" y="135" width="232" height="56" rx="8" fill="#10253F" stroke="#203953"/>
-<text x="38" y="161" font-size="23" font-weight="700" fill="#7DDFFF" text-anchor="start">5</text>
-<text x="38" y="178" font-size="12" font-weight="400" fill="#9DAFC2" text-anchor="start">Longest streak · days</text>
+<text x="38" y="161" font-size="23" font-weight="700" fill="#7DDFFF">5</text>
+<text x="38" y="178" font-size="12" fill="#9DAFC2">Longest streak · days</text>
 <rect x="264" y="135" width="232" height="56" rx="8" fill="#10253F" stroke="#203953"/>
-<text x="277" y="161" font-size="23" font-weight="700" fill="#7DDFFF" text-anchor="start">1</text>
-<text x="277" y="178" font-size="12" font-weight="400" fill="#9DAFC2" text-anchor="start">Streak at snapshot · days</text>
+<text x="277" y="161" font-size="23" font-weight="700" fill="#7DDFFF">1</text>
+<text x="277" y="178" font-size="12" fill="#9DAFC2">Streak at snapshot · days</text>
 <rect x="503" y="135" width="232" height="56" rx="8" fill="#10253F" stroke="#203953"/>
-<text x="516" y="161" font-size="23" font-weight="700" fill="#7DDFFF" text-anchor="start">12</text>
-<text x="516" y="178" font-size="12" font-weight="400" fill="#9DAFC2" text-anchor="start">Peak daily contributions</text>
+<text x="516" y="161" font-size="23" font-weight="700" fill="#7DDFFF">12</text>
+<text x="516" y="178" font-size="12" fill="#9DAFC2">Peak daily contributions</text>
 <rect x="25" y="202" width="710" height="165" rx="10" fill="#0C192A" stroke="#203953"/>
-<text x="39" y="224" font-size="15" font-weight="650" fill="#F5F7FA" text-anchor="start">Monthly contributions</text>
-<text x="721" y="224" font-size="11" font-weight="400" fill="#9DAFC2" text-anchor="end">Calendar totals</text>
+<text x="39" y="224" font-size="15" font-weight="650" fill="#F5F7FA">Monthly contributions</text>
+<text x="721" y="224" font-size="11" fill="#9DAFC2" text-anchor="end">Calendar totals</text>
 <rect x="61.38" y="331" width="26" height="2" rx="3" fill="#263649" stroke="none"/>
 <text x="74.38" y="325" font-size="10" font-weight="650" fill="#9DAFC2" text-anchor="middle">0</text>
 <text x="74.38" y="348" font-size="10" font-weight="500" fill="#C0C9D4" text-anchor="middle">Dec</text>
-<text x="74.38" y="360" font-size="9" font-weight="400" fill="#9DAFC2" text-anchor="middle">2025</text>
+<text x="74.38" y="360" font-size="9" fill="#9DAFC2" text-anchor="middle">2025</text>
 <rect x="112.15" y="331" width="26" height="2" rx="3" fill="#263649" stroke="none"/>
 <text x="125.15" y="325" font-size="10" font-weight="650" fill="#9DAFC2" text-anchor="middle">0</text>
 <text x="125.15" y="348" font-size="10" font-weight="500" fill="#C0C9D4" text-anchor="middle">Jan</text>
-<text x="125.15" y="360" font-size="9" font-weight="400" fill="#9DAFC2" text-anchor="middle">2026</text>
+<text x="125.15" y="360" font-size="9" fill="#9DAFC2" text-anchor="middle">2026</text>
 <rect x="162.92" y="331" width="26" height="2" rx="3" fill="#263649" stroke="none"/>
 <text x="175.92" y="325" font-size="10" font-weight="650" fill="#9DAFC2" text-anchor="middle">0</text>
 <text x="175.92" y="348" font-size="10" font-weight="500" fill="#C0C9D4" text-anchor="middle">Feb</text>
@@ -68,35 +68,35 @@
 <text x="683.62" y="255.0" font-size="10" font-weight="650" fill="#7DDFFF" text-anchor="middle">34</text>
 <text x="683.62" y="348" font-size="10" font-weight="500" fill="#C0C9D4" text-anchor="middle">Dec</text>
 <rect x="25" y="378" width="710" height="105" rx="10" fill="#0C192A" stroke="#203953"/>
-<text x="39" y="401" font-size="15" font-weight="650" fill="#F5F7FA" text-anchor="start">Activity by weekday</text>
-<text x="39" y="422" font-size="11" font-weight="500" fill="#C0C9D4" text-anchor="start">Mon</text>
+<text x="39" y="401" font-size="15" font-weight="650" fill="#F5F7FA">Activity by weekday</text>
+<text x="39" y="422" font-size="11" font-weight="500" fill="#C0C9D4">Mon</text>
 <text x="123" y="422" font-size="11" font-weight="650" fill="#7DDFFF" text-anchor="end">10</text>
 <rect x="39" y="433" width="84" height="10" rx="5" fill="#263649" stroke="none"/>
 <rect x="39" y="433" width="42.0" height="10" rx="5" fill="#00B4F0" stroke="none"/>
-<text x="137" y="422" font-size="11" font-weight="500" fill="#C0C9D4" text-anchor="start">Tue</text>
+<text x="137" y="422" font-size="11" font-weight="500" fill="#C0C9D4">Tue</text>
 <text x="221" y="422" font-size="11" font-weight="650" fill="#7DDFFF" text-anchor="end">16</text>
 <rect x="137" y="433" width="84" height="10" rx="5" fill="#263649" stroke="none"/>
 <rect x="137" y="433" width="67.2" height="10" rx="5" fill="#00B4F0" stroke="none"/>
-<text x="235" y="422" font-size="11" font-weight="500" fill="#C0C9D4" text-anchor="start">Wed</text>
+<text x="235" y="422" font-size="11" font-weight="500" fill="#C0C9D4">Wed</text>
 <text x="319" y="422" font-size="11" font-weight="650" fill="#7DDFFF" text-anchor="end">17</text>
 <rect x="235" y="433" width="84" height="10" rx="5" fill="#263649" stroke="none"/>
 <rect x="235" y="433" width="71.4" height="10" rx="5" fill="#00B4F0" stroke="none"/>
-<text x="333" y="422" font-size="11" font-weight="500" fill="#C0C9D4" text-anchor="start">Thu</text>
+<text x="333" y="422" font-size="11" font-weight="500" fill="#C0C9D4">Thu</text>
 <text x="417" y="422" font-size="11" font-weight="650" fill="#7DDFFF" text-anchor="end">12</text>
 <rect x="333" y="433" width="84" height="10" rx="5" fill="#263649" stroke="none"/>
 <rect x="333" y="433" width="50.4" height="10" rx="5" fill="#00B4F0" stroke="none"/>
-<text x="431" y="422" font-size="11" font-weight="500" fill="#C0C9D4" text-anchor="start">Fri</text>
+<text x="431" y="422" font-size="11" font-weight="500" fill="#C0C9D4">Fri</text>
 <text x="515" y="422" font-size="11" font-weight="650" fill="#7DDFFF" text-anchor="end">10</text>
 <rect x="431" y="433" width="84" height="10" rx="5" fill="#263649" stroke="none"/>
 <rect x="431" y="433" width="42.0" height="10" rx="5" fill="#00B4F0" stroke="none"/>
-<text x="529" y="422" font-size="11" font-weight="500" fill="#C0C9D4" text-anchor="start">Sat</text>
+<text x="529" y="422" font-size="11" font-weight="500" fill="#C0C9D4">Sat</text>
 <text x="613" y="422" font-size="11" font-weight="650" fill="#7DDFFF" text-anchor="end">20</text>
 <rect x="529" y="433" width="84" height="10" rx="5" fill="#263649" stroke="none"/>
 <rect x="529" y="433" width="84.0" height="10" rx="5" fill="#00B4F0" stroke="none"/>
-<text x="627" y="422" font-size="11" font-weight="500" fill="#C0C9D4" text-anchor="start">Sun</text>
+<text x="627" y="422" font-size="11" font-weight="500" fill="#C0C9D4">Sun</text>
 <text x="711" y="422" font-size="11" font-weight="650" fill="#7DDFFF" text-anchor="end">14</text>
 <rect x="627" y="433" width="84" height="10" rx="5" fill="#263649" stroke="none"/>
 <rect x="627" y="433" width="58.8" height="10" rx="5" fill="#00B4F0" stroke="none"/>
-<text x="39" y="467" font-size="11" font-weight="400" fill="#9DAFC2" text-anchor="start">Counts by weekday, summed across the displayed calendar.</text>
-<text x="25" y="504" font-size="11" font-weight="400" fill="#9DAFC2" text-anchor="start">Source: GitHub contribution calendar • boundary months may be partial • counts are not commit-only totals.</text>
+<text x="39" y="467" font-size="11" fill="#9DAFC2">Counts by weekday, summed across the displayed calendar.</text>
+<text x="25" y="504" font-size="11" fill="#9DAFC2">Source: GitHub contribution calendar • boundary months may be partial • counts are not commit-only totals.</text>
 </svg>

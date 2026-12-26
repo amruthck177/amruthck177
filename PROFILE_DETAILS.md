@@ -28,23 +28,6 @@ The technologies below reflect tools I have used in projects and coursework. I a
 
 ## Project case studies
 
-### GradePilot — Academic planning for VTU students
-
-**Problem:** Students often need to bring together semester results, credits, backlogs and academic targets to understand their progress.
-
-**Implementation:** Development-stage academic planning system with a tested local backend and a separate responsive frontend prototype.
-
-- Student-assisted result PDF import and GPA calculations.
-- Semester planning, target GPA guidance and backlog flags.
-- Manual reminders and a frontend prototype with light/dark themes.
-- Backend API and data models designed for future frontend integration.
-
-**Stack:** Python · FastAPI · SQLite · HTML/CSS/JavaScript
-
-**Status:** MVP under development. Frontend–backend integration, verified syllabus coverage and authorized live result access remain pending. Not affiliated with VTU.
-
-[Explore GradePilot](https://github.com/amruthck177/GradePilot)
-
 ### Digital Attendance System — Classroom automation
 
 **Problem:** Manual attendance consumes classroom time and creates challenges when managing student records.
@@ -169,6 +152,7 @@ These repositories were selected after reviewing documentation, setup instructio
 | [XP & Streak Card](https://github.com/amruthck177/xp_card) | A gamified activity tracker with quests, XP and streak history. |
 | [Space Escaper](https://github.com/amruthck177/space_escaper) | A browser arcade shooter with asteroids, power-ups and leaderboards. |
 | [DEADBEEF](https://github.com/amruthck177/DEADBEEF) | A browser survival game with escalating hazards and accessibility controls. |
+| [GradePilot](https://github.com/amruthck177/GradePilot) | In development: VTU academic planning MVP (FastAPI and SQLite); frontend–backend integration pending. |
 
 ## GitHub developer analytics
 

@@ -2,7 +2,7 @@ const fs=require('fs'),path=require('path');
 const OUT=path.resolve(__dirname,'../assets/v3/workflow.svg');
 const C={white:'#F5F7FA',silver:'#C0C9D4',muted:'#9DAFC2',cyan:'#7DDFFF',blue:'#00B4F0',panel:'#0C192A',navy:'#10253F',stroke:'#203953',border:'#304A65'};
 const E=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-const T=(x,y,text,size=13,fill=C.silver,weight=400,anchor='start')=>`<text x="${x}" y="${y}" font-size="${size}" font-weight="${weight}" fill="${fill}" text-anchor="${anchor}">${E(text)}</text>`;
+const T=(x,y,text,size=13,fill=C.silver,weight=400,anchor='start')=>`<text x="${x}" y="${y}" font-size="${size}"${weight===400?'':` font-weight="${weight}"`} fill="${fill}" text-anchor="${anchor}">${E(text)}</text>`;
 const R=(x,y,w,h,fill=C.panel,stroke=C.stroke,r=12)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" stroke="${stroke}"/>`;
 const L=(x,y,arr,size=13,color=C.silver,lead=19)=>arr.map((s,i)=>T(x,y+i*lead,s,size,color)).join('');
 const A=d=>`<path d="${d}" stroke="${C.blue}" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>`;

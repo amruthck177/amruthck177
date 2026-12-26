@@ -4,7 +4,7 @@ fs.mkdirSync(OUT,{recursive:true});
 const C={bg:'#07111F',panel:'#0C192A',navy:'#10253F',border:'#203953',bright:'#7DDFFF',accent:'#00B4F0',silver:'#C0C9D4',white:'#F5F7FA',muted:'#9DAFC2'};
 const e=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const R=(x,y,w,h,fill=C.panel,stroke=C.border,r=12)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" stroke="${stroke}"/>`;
-const T=(x,y,text,size=14,fill=C.white,weight=400,extra='')=>`<text x="${x}" y="${y}" font-size="${size}" font-weight="${weight}" fill="${fill}" ${extra}>${e(text)}</text>`;
+const T=(x,y,text,size=14,fill=C.white,weight=400,extra='')=>`<text x="${x}" y="${y}" font-size="${size}"${weight===400?'':` font-weight="${weight}"`} fill="${fill}"${extra?' '+extra:''}>${e(text)}</text>`;
 const L=(x,y,a,size=14,fill=C.silver,lead=20)=>a.map((s,i)=>T(x,y+i*lead,s,size,fill)).join('');
 const icon=(type,x,y)=>{
  const items={education:'M3 10L12 5L21 10L12 15Z M6 12V17C9 20 15 20 18 17V12 M21 10V17',spark:'M12 3V7 M12 17V21 M3 12H7 M17 12H21 M7 7L9 9 M15 15L17 17 M7 17L9 15 M15 9L17 7 M12 8L16 12L12 16L8 12Z',code:'M8 5L2 12L8 19 M16 5L22 12L16 19 M14 3L10 21',workflow:'M3 6H10V12H3Z M14 12H21V18H14Z M10 9H17V12 M6.5 12V15H14',layers:'M12 3L22 8L12 13L2 8Z M2 12L12 17L22 12 M2 16L12 21L22 16',target:'M12 3A9 9 0 1 0 21 12 M12 7A5 5 0 1 0 17 12 M12 12L20 4 M20 4V9 M20 4H15'};

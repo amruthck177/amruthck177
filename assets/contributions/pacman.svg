@@ -4,22 +4,22 @@
 <rect width="760" height="263" rx="14" fill="#07111f"/>
 <rect x="1" y="1" width="758" height="261" rx="13" fill="none" stroke="#203953"/>
 <text x="25" y="35" font-size="21" font-weight="700" fill="#f5f7fa">ACK · Pixel Chase</text>
-<text x="25" y="55" font-size="12" font-weight="400" fill="#9dafc2">GitHub activity • 2025-12-21 to 2026-12-26</text>
+<text x="25" y="55" font-size="12" fill="#9dafc2">GitHub activity • 2025-12-21 to 2026-12-26</text>
 <rect x="25" y="68" width="165" height="48" rx="9" fill="#10253f" stroke="#203953"/>
 <text x="37" y="88" font-size="16" font-weight="700" fill="#7ddfff">99</text>
-<text x="37" y="104" font-size="10" font-weight="400" fill="#9dafc2">Contributions</text>
+<text x="37" y="104" font-size="10" fill="#9dafc2">Contributions</text>
 <rect x="205" y="68" width="165" height="48" rx="9" fill="#10253f" stroke="#203953"/>
 <text x="217" y="88" font-size="16" font-weight="700" fill="#7ddfff">30</text>
-<text x="217" y="104" font-size="10" font-weight="400" fill="#9dafc2">Active days</text>
+<text x="217" y="104" font-size="10" fill="#9dafc2">Active days</text>
 <rect x="385" y="68" width="165" height="48" rx="9" fill="#10253f" stroke="#203953"/>
 <text x="397" y="88" font-size="16" font-weight="700" fill="#7ddfff">34</text>
-<text x="397" y="104" font-size="10" font-weight="400" fill="#9dafc2">Last 30 days</text>
+<text x="397" y="104" font-size="10" fill="#9dafc2">Last 30 days</text>
 <rect x="565" y="68" width="165" height="48" rx="9" fill="#10253f" stroke="#203953"/>
 <text x="577" y="88" font-size="16" font-weight="700" fill="#7ddfff">5</text>
-<text x="577" y="104" font-size="10" font-weight="400" fill="#9dafc2">Longest streak (days)</text>
-<text x="20" y="149" font-size="9" font-weight="400" fill="#9dafc2">Mon</text>
-<text x="20" y="173" font-size="9" font-weight="400" fill="#9dafc2">Wed</text>
-<text x="20" y="197" font-size="9" font-weight="400" fill="#9dafc2">Fri</text>
+<text x="577" y="104" font-size="10" fill="#9dafc2">Longest streak (days)</text>
+<text x="20" y="149" font-size="9" fill="#9dafc2">Mon</text>
+<text x="20" y="173" font-size="9" fill="#9dafc2">Wed</text>
+<text x="20" y="197" font-size="9" fill="#9dafc2">Fri</text>
 <rect x="58" y="129" width="10" height="10" rx="2" fill="#263649"><title>2025-12-21: 0</title></rect>
 <rect x="58" y="141" width="10" height="10" rx="2" fill="#263649"><title>2025-12-22: 0</title></rect>
 <rect x="58" y="153" width="10" height="10" rx="2" fill="#263649"><title>2025-12-23: 0</title></rect>
@@ -392,12 +392,12 @@
 <rect x="682" y="189" width="10" height="10" rx="2" fill="#263649"><title>2026-12-25: 0</title></rect>
 <rect x="682" y="201" width="10" height="10" rx="2" fill="#164e71"><title>2026-12-26: 1</title></rect>
 <g class="moving"><path fill="#ffd55d" d="M0 0 L5 -3 A6 6 0 1 0 5 3 Z"><animate attributeName="d" values="M0 0 L5 -3 A6 6 0 1 0 5 3 Z;M0 0 L6 -0.5 A6 6 0 1 0 6 0.5 Z;M0 0 L5 -3 A6 6 0 1 0 5 3 Z" dur=".35s" repeatCount="indefinite"/></path><animateMotion dur="27s" repeatCount="indefinite" path="M63 134H687V146H63V158H687V170H63V182H687V194H63V206H687" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear" rotate="auto"/></g>
-<text x="25" y="246" font-size="10" font-weight="400" fill="#9dafc2">Low</text>
+<text x="25" y="246" font-size="10" fill="#9dafc2">Low</text>
 <rect x="51" y="236" width="10" height="10" rx="2" fill="#263649"/>
 <rect x="63" y="236" width="10" height="10" rx="2" fill="#164e71"/>
 <rect x="75" y="236" width="10" height="10" rx="2" fill="#087fae"/>
 <rect x="87" y="236" width="10" height="10" rx="2" fill="#00afe2"/>
 <rect x="99" y="236" width="10" height="10" rx="2" fill="#7ddfff"/>
-<text x="115" y="246" font-size="10" font-weight="400" fill="#9dafc2">High</text>
-<text x="186" y="246" font-size="10" font-weight="400" fill="#9dafc2">Public contribution calendar • animated path</text>
+<text x="115" y="246" font-size="10" fill="#9dafc2">High</text>
+<text x="186" y="246" font-size="10" fill="#9dafc2">Public contribution calendar • animated path</text>
 </svg>
