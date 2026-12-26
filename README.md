@@ -19,7 +19,7 @@
 
 <a name="ack-about"></a>
 
-<p align="center"><img src="./assets/dashboard/overview-full.svg" width="100%" alt="Detailed developer overview: academic focus, development interests, problem solving and career goal."/></p>
+<p align="center"><img src="./assets/v3/overview.svg" width="100%" alt="Amruth C K: detailed developer overview, academic profile, AI and ML interests, full-stack development, academic automation, problem solving and current learning goals."/></p>
 
 <a name="ack-skills"></a>
 
