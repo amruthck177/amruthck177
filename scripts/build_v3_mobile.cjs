@@ -17,14 +17,14 @@ const projects=[
  ['LinkGuard','Explainable URL analysis.'],
  ['ACK Portfolio','Personal developer portfolio.']
 ];
-let s=shell(1042,'Amruth C K — compact mobile dashboard','AI and ML engineering student, Yenepoya Institute of Technology, 2024–2028 expected. Aspiring software engineer. Technology ecosystem and eight project summaries. For detailed case studies, analytics and workflow use the full dashboard.');
-s+=T(17,29,'ACK INTELLIGENCE OS',13,C.cyan,700)+T(17,64,'Amruth C K',30,C.white,760)+lines(17,90,['AI/ML engineering student','Aspiring software engineer'],16,C.silver,22)+T(17,140,'Yenepoya Institute of Technology',14,C.silver,550)+T(17,160,'B.Tech AI/ML · 2024–2028 (expected)',13,C.muted);
-s+=heading(196,'Technology ecosystem');
+let s=shell(1020,'Amruth C K — compact mobile dashboard','AI and ML engineering student, Yenepoya Institute of Technology, 2024–2028 expected. Aspiring software engineer. Technology ecosystem and eight project summaries. For detailed case studies, analytics and workflow use the full dashboard.');
+s+=T(17,42,'Amruth C K',30,C.white,760)+lines(17,68,['AI/ML engineering student','Aspiring software engineer'],16,C.silver,22)+T(17,118,'Yenepoya Institute of Technology',14,C.silver,550)+T(17,138,'B.Tech AI/ML · 2024–2028 (expected)',13,C.muted);
+s+=heading(174,'Technology ecosystem');
 const skills=[['Programming','Python, JavaScript, TypeScript'],['Frontend','HTML, CSS, React, Vite, Tailwind'],['Backend & data','FastAPI, Flask, Node.js, Express'],['Databases','MySQL, SQLite, MongoDB'],['Applied AI & tools','Gemini, OR-Tools, pandas, Git, pytest']];
-for(const [i,[title,detail]] of skills.entries()){const y=214+i*64;s+=R(17,y,356,56)+T(29,y+20,title,14,C.cyan,700)+T(29,y+40,detail,14,C.silver)}
-s+=heading(562,'Featured projects');
-for(const [i,[title,detail]] of projects.entries()){const y=581+i*54;s+=R(17,y,356,49)+T(29,y+18,title,14.5,C.white,700)+T(29,y+36,detail,13.3,C.silver)}
-s+=T(17,1029,'Full case studies and links in the full dashboard.',12,C.muted)+'</svg>';
+for(const [i,[title,detail]] of skills.entries()){const y=192+i*64;s+=R(17,y,356,56)+T(29,y+20,title,14,C.cyan,700)+T(29,y+40,detail,14,C.silver)}
+s+=heading(540,'Featured projects');
+for(const [i,[title,detail]] of projects.entries()){const y=559+i*54;s+=R(17,y,356,49)+T(29,y+18,title,14.5,C.white,700)+T(29,y+36,detail,13.3,C.silver)}
+s+=T(17,1007,'Full case studies and links in the full dashboard.',12,C.muted)+'</svg>';
 fs.writeFileSync(path.join(OUT,'overview.svg'),s);
 let q=shell(500,'Learning, workflow and opportunities','Current learning priorities: Python, DSA, software engineering, AI and ML, system design and UI/UX. Engineering workflow: requirements, planning, design, implementation, tests, improve and deploy. Open to internship, collaboration, freelance and mentorship interests.');
 q+=heading(32,'Learning priorities');
