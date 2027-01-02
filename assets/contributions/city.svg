@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 285" width="760" height="285" role="img" aria-label="ACK · Contribution City">
-<title>ACK · Contribution City</title><desc>252 contributions. Each column represents one day; taller columns indicate more activity.</desc>
+<title>ACK · Contribution City</title><desc>261 contributions. Each column represents one day; taller columns indicate more activity.</desc>
 <style>text{font-family:system-ui,-apple-system,Segoe UI,sans-serif}.a{opacity:.68}.b{opacity:.44}</style>
 <rect width="760" height="285" rx="14" fill="#07111f"/>
 <rect x="1" y="1" width="758" height="283" rx="13" fill="none" stroke="#203953"/>
 <text x="25" y="35" font-size="21" font-weight="700" fill="#f5f7fa">ACK · Contribution City</text>
-<text x="25" y="55" font-size="12" fill="#9dafc2">252 contributions • each column is a day</text>
+<text x="25" y="55" font-size="12" fill="#9dafc2">261 contributions • each column is a day</text>
 <g fill="#263649"><title>2025-12-28: 0</title><path d="M70 128l9.46 2.97v-1l-9.46 -2.97Z" class="a"/><path d="M79.46 130.97l6.15 -2.97v-1l-6.15 2.97Z" class="b"/><path d="M70 127l9.46 2.97 6.15 -2.97 -9.46 -2.97Z"/></g>
 <g fill="#263649"><title>2025-12-29: 0</title><path d="M62.52 131.3l9.46 2.97v-1l-9.46 -2.97Z" class="a"/><path d="M71.98 134.27l6.15 -2.97v-1l-6.15 2.97Z" class="b"/><path d="M62.52 130.3l9.46 2.97 6.15 -2.97 -9.46 -2.97Z"/></g>
 <g fill="#263649"><title>2026-01-04: 0</title><path d="M81 129.81l9.46 2.97v-1l-9.46 -2.97Z" class="a"/><path d="M90.46 132.78l6.15 -2.97v-1l-6.15 2.97Z" class="b"/><path d="M81 128.81l9.46 2.97 6.15 -2.97 -9.46 -2.97Z"/></g>
@@ -374,6 +374,7 @@
 <g fill="#263649"><title>2026-12-25: 0</title><path d="M593.6 237.06l9.46 2.97v-1l-9.46 -2.97Z" class="a"/><path d="M603.06 240.03l6.15 -2.97v-1l-6.15 2.97Z" class="b"/><path d="M593.6 236.06l9.46 2.97 6.15 -2.97 -9.46 -2.97Z"/></g>
 <g fill="#164e71"><title>2026-12-31: 10</title><path d="M612.08 235.58l9.46 2.97v-15.52l-9.46 -2.97Z" class="a"/><path d="M621.54 238.55l6.15 -2.97v-15.52l-6.15 2.97Z" class="b"/><path d="M612.08 220.06l9.46 2.97 6.15 -2.97 -9.46 -2.97Z"/></g>
 <g fill="#7ddfff"><title>2026-12-26: 144</title><path d="M586.12 240.37l9.46 2.97v-69l-9.46 -2.97Z" class="a"/><path d="M595.58 243.34l6.15 -2.97v-69l-6.15 2.97Z" class="b"/><path d="M586.12 171.37l9.46 2.97 6.15 -2.97 -9.46 -2.97Z"/></g>
-<g fill="#263649"><title>2027-01-01: 0</title><path d="M604.6 238.88l9.46 2.97v-1l-9.46 -2.97Z" class="a"/><path d="M614.06 241.85l6.15 -2.97v-1l-6.15 2.97Z" class="b"/><path d="M604.6 237.88l9.46 2.97 6.15 -2.97 -9.46 -2.97Z"/></g>
+<g fill="#164e71"><title>2027-01-01: 9</title><path d="M604.6 238.88l9.46 2.97v-14.69l-9.46 -2.97Z" class="a"/><path d="M614.06 241.85l6.15 -2.97v-14.69l-6.15 2.97Z" class="b"/><path d="M604.6 224.19l9.46 2.97 6.15 -2.97 -9.46 -2.97Z"/></g>
+<g fill="#263649"><title>2027-01-02: 0</title><path d="M597.12 242.18l9.46 2.97v-1l-9.46 -2.97Z" class="a"/><path d="M606.58 245.15l6.15 -2.97v-1l-6.15 2.97Z" class="b"/><path d="M597.12 241.18l9.46 2.97 6.15 -2.97 -9.46 -2.97Z"/></g>
 <text x="20" y="270" font-size="10" fill="#9dafc2">Height and color encode daily contribution count • not repository count</text>
 </svg>
